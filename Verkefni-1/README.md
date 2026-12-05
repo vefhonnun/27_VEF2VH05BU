@@ -3,9 +3,9 @@
 ### Markmið:
 Nemendur geta skipulagt vefverkefni og forhannað vef áður en forritun hefst. Þeir geta skilgreint markmið og markhóp, safnað og flokkað efni og miðlað hugmyndum sínum með skipuriti, tengiramma og frumgerð.
 
-### Verkefni
+### Verkefnalýsing
 
-Veldu fyrirtæki, félag, þjónustu eða viðburð sem vefurinn á að kynna. Vinna skal verkefnið í eftirfarandi skrefum:
+Hér þarf að koma ákveðin kröfulýsing frá fyrirtæki sem óskar eftir hönnun á vef ...
 
 1. **Hugmynd og markmið:** Lýstu tilgangi vefsins, hverjir muni nota hann og hvað notendur eiga að geta gert eða fundið.
 1. **Gagnaöflun:** Safnaðu saman texta, myndum og öðrum upplýsingum sem eiga heima á vefnum. Skráðu hvaðan efnið kemur og gakktu úr skugga um að þú hafir heimild til að nota það.
