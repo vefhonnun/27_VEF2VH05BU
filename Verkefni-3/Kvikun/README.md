@@ -1,6 +1,6 @@
 # Efni og skipulag vefs
 
-Þetta er viðbótarefni við [verkefni 3](../README.md) um efnisöflun og skipulag vefs. Notaðu viðfangsefni að eigin vali; þetta er ekki sérstakt viðburðaverkefni. Nánari leiðbeiningar um skipulagningu og forhönnun eru í [námsefni verkefnis 1](<../../Verkefni-1/Undirbúningur og skipulagning/Námsefni-1/README.md>).
+Þetta er viðbótarefni við [verkefni 3](../README.md) um efnisöflun og skipulag vefs. Notaðu viðfangsefni að eigin vali; þetta er ekki sérstakt viðburðaverkefni. Nánari leiðbeiningar um skipulagningu og forhönnun eru í [námsefni verkefnis 1](<../../Verkefni-1/Undirbúningur og skipulagning/README.md>).
 
 > „Áætlanir eru einskis virði, en skipulagning skiptir öllu máli.“ <br> _Dwight Eisenhover_
 
@@ -30,7 +30,7 @@
 1. Tengirammi (_wireframe_)
 1. Stílbragð (_style tile_)
 
-[Sjá nánar um skipulagningu og frumgerð](<../../Verkefni-1/Undirbúningur og skipulagning/Námsefni-1/README.md>)
+[Sjá nánar um skipulagningu og frumgerð](<../../Verkefni-1/Undirbúningur og skipulagning/README.md>)
 
 ### Námsmat 5%
 

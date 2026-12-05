@@ -4,7 +4,7 @@ Verkefnið fjallar almennt um tæknilegar lausnir og kvikun á vef. Notaðu vef 
 
 ### Hönnun og kvikun
 
-Skoðaðu hugmyndavinnu, skipulag og frumgerð í [námsefni verkefnis 1](<../Verkefni-1/Undirbúningur og skipulagning/Námsefni-1/README.md>) ef þú þarft að rifja upp undirbúning vefs. Veldu svo tæknilegar lausnir sem henta því viðfangsefni sem þú ert að vinna með.
+Skoðaðu hugmyndavinnu, skipulag og frumgerð í [námsefni verkefnis 1](<../Verkefni-1/Undirbúningur og skipulagning/README.md>) ef þú þarft að rifja upp undirbúning vefs. Veldu svo tæknilegar lausnir sem henta því viðfangsefni sem þú ert að vinna með.
 
 ### Kvikun
 

@@ -51,9 +51,9 @@ _Gangi þér vel_ 😊
 
 #### Bjargir
 
-* [Hugmyndavinna](<Undirbúningur og skipulagning/Námsefni-1/hugmyndavinna/README.md>)
-* [Skipulagning og undirbúningur](<Undirbúningur og skipulagning/Námsefni-1/Skipulagning/README.md>)
-* [Viðmótshönnun og frumgerð](<Undirbúningur og skipulagning/Námsefni-1/Frumhönnun/README.md>)
+* [Hugmyndavinna](<Undirbúningur og skipulagning/hugmyndavinna/README.md>)
+* [Skipulagning og undirbúningur](<Undirbúningur og skipulagning/Skipulagning/README.md>)
+* [Viðmótshönnun og frumgerð](<Undirbúningur og skipulagning/Frumhönnun/README.md>)
 * [Frágangur](../Verkefni-4/Frágangur/README.md)
 * [Uppsetning vefs á GitHub Pages](../Verkefni-4/uppsetning-github.io/README.md)
 
