@@ -31,14 +31,14 @@ Nemendur vinna að verkefnum sínum með aðstoð gervigreindar. Kynntar eru vi�
 1. verkefni. Nemendur eiga að búa til vef fyrir fyrirtæki. Það þarf að afla gagna, skipuleggja vefinn og gera tillögu að útliti vefsins.
 1. Nemendur setja upp veframma (_web framework_) , grid, töflur og form. Efnisyfirlit er sett í fellilista.
 1. verkefni. Unnið er með SVG teikningar og leturtáknsafn búið til. Kvikun, CSS _transition, transform & @keyframe_ 
-1. verkefni. Vefur fyrir viðburð. 
-   * Hópverkefni, 2 eða 3 nemendur vinna saman:
-      * safna saman texta og myndum sem hægt er að nota
-      * ákveða litaþema og leturval vefs (_Style-tyle_)
-      * búa til vefkort (_Site-map_) 
-      * leiðakerfi (_Wire-frame_)
-      * verkefnið á að vera vefsíða fyrir viðburð. 
-      * framleiðsla og frágangur
+1. **Hópverkefni**, 2 eða 3 nemendur vinna saman.
+      * Verkefnið á að vera vefsíða fyrir viðburð. 
+      * Safna saman texta og myndum sem hægt er að nota
+      * Ákveða litaþema og leturval vefs (_Style-tyle_)
+      * Búa til vefkort (_Site-map_) 
+      * Leiðakerfi (_Wire-frame_)
+      * Frumgerð (_Prototype_)
+      * Framleiðsla og frágangur
       * Vefur er birtur á internetinu
    
 #### Bjargir
