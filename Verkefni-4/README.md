@@ -1,6 +1,15 @@
 # Hópverkefni
 
-<!--verklýsing hér -->
+Tveir eða þrír nemendur vinna saman að vef fyrir viðburð. Skipuleggið vinnuna með verkáætlun og byggið á forhönnun, efnisöflun og tæknilegri vinnu úr fyrri verkefnum.
+
+Vefurinn á að kynna viðburðinn á skýran og aðgengilegan hátt. Safnið saman texta og myndum sem þið hafið heimild til að nota, ákveðið lita- og leturval og ljúkið hönnun og virkni vefsins. Prófið síðurnar í mismunandi skjástærðum, gangið frá skrám og birtið vefinn á internetinu.
+
+### Verkefnaskil
+
+- Skilið verkáætlun og öðrum vinnugögnum í **Verkefni 4** í Canvas.
+- Skilið lokaafurð og tengli á birta vefinn í **Verkefni 4** í Canvas.
+- Vefurinn skal vera aðgengilegur á `https://<notandi>.github.io/<undirlén>/`.
+- [Leiðbeiningar um birtingu á GitHub Pages](uppsetning-github.io/README.md).
 
 ### Námsmat 40% 
 
@@ -28,7 +37,7 @@
 - **3%** Vefurinn birtur á internetinu 
     * https://(_notandi_).github.io/(_undirlén_)
 
-- Öllum vinnugögnum skal skilað í **Verkefni 1** í Canvas 
+- Öllum vinnugögnum skal skilað í **Verkefni 4** í Canvas.
 
 #### Einkunn verður birt í Canvas
 

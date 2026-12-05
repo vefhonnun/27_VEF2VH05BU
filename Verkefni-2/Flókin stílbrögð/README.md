@@ -33,7 +33,7 @@ _Veljið tákn sem passa við ykkar efnisyfirlit_
 #### Verkefnaskil
 
 - SVG tákn  
-- Vefsíðu og stílsíðum er skilað í Canvas/VEFÞ1VG/Verkefni-3 í **.zip** skrá.
+- Skilaðu SVG-lógói ásamt vefsíðu og stílsíðum með öðrum skilum í **Verkefni 2** í Canvas sem **.zip** skrá.
 
 #### Einkunn verður birt í Canvas
 

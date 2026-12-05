@@ -1,13 +1,21 @@
-# Kvikun 
+# Viðburðavefur og kvikun
 
-* Notið eftirfarandi CSS eigindi eftir þörfum
+Í þessu verkefni er unnið áfram með forhönnun og efni vefsins. Notaðu skipulag og frumgerð úr verkefni 1 sem grunn, eða uppfærðu þau fyrir viðburðavef. Sameinaðu hér vinnu við gerð viðburðavefs og CSS-kvikun.
+
+### Viðburðavefur
+
+Skilgreindu viðburðinn og markhóp hans. Safnaðu saman texta og myndum, skipuleggðu efnið og tryggðu að útlit, litir og letur styðji við markmið vefsins. Notaðu [leiðbeiningar um hugmyndavinnu, skipulag og frumgerð](Kvikun/Námsefni-5/README.md) til að yfirfara skipurit, tengiramma, stílbragð og frumgerð áður en þú heldur áfram með vefinn.
+
+### Kvikun
+
+Notaðu eftirfarandi CSS-eigindi eftir þörfum:
   * _„transition“_  
   * _„transform“_ 
   * _„animation“_
 
-### Áríðandi tilkynning
+#### Tilkynning
 
-Bættu tilkynningu við vefsíðuna sem þú hefur verið að vinna með í 4. verkefni. Tilkynningin á að renna yfir skjáinn frá hægri til vinstri.
+Bættu tilkynningu við vefsíðuna sem þú hefur unnið með í verkefni 2. Láttu hana renna yfir skjáinn frá hægri til vinstri.
 
 - [Sjá nánari umfjöllun hér](Námsefni-4/README.md)
 - [Dæmi á W3Schools](https://www.w3schools.com/css/css3_animations.asp)
@@ -20,7 +28,7 @@ Bættu tilkynningu við vefsíðuna sem þú hefur verið að vinna með í 4. v
 
 Settu viðbragðshreyfingu á hnapp í formið á forsíðunni
 
-- [Sjá nánar, transition og transform](Námsefni-4/transition-form.md)
+- [Sjá nánar um transition og transform](Námsefni-4/transition-form.md)
 - [Safn, animista.net/](https://animista.net/) (nýtt)
 - [Safn, animate.style](https://animate.style/)
 
@@ -47,9 +55,9 @@ Yfirleitt er Wi-Fi tengingar góðar hér á höfuðborgarsvæðinu svo til að 
 - Viðbragsðshreyfing á hnapp (_Transform animation_)
 
 
-#### Vekefnaskil
+#### Verkefnaskil
 
-Vefsíðu og stílsíðum er skilað í Canvas/VEFÞ2VH05AU/Verkefni-4 í **.zip** skrá. 
+Skilaðu vefsíðu og stílsíðum í **Verkefni 3** í Canvas sem **.zip** skrá. Láttu fylgja með skipulags- og forhönnunargögn sem þú hefur búið til eða uppfært fyrir viðburðavefinn.
 
 #### Einkunn verður birt í Canvas
 

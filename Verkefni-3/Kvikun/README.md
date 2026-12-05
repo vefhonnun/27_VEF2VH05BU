@@ -1,5 +1,7 @@
 # Vefur fyrir viðburð
 
+Þessi lýsing er hluti af [verkefni 3](../README.md), þar sem unnið er með viðburðavef og CSS-kvikun. Skipulag og forhönnun úr verkefni 1 má nýta áfram og aðlaga að viðburðinum.
+
 > „Áætlanir eru einskis virði, en skipulagning skiptir öllu máli.“ <br> _Dwight Eisenhover_
 
 ### Markmið:
@@ -50,7 +52,7 @@
 
 ### Verkefnaskil
 
-- Öllum undirbúningsgögnum er skilað í Canvas/VEFÞ2VH05BU/Verkefni 5
+- Skilaðu undirbúningsgögnum með öðrum skilum í **Verkefni 3** í Canvas.
 
 #### _Einkunn verður birt í Canvas_
 

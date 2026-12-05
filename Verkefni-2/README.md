@@ -1,17 +1,18 @@
-# CSS grunnsíða - _CSS boilerplate_
+# Veframmi og grunnþættir vefs
  
 ### Markmið:
 - Nemendur öðlast skilning á skipulagningu stílsíðukerfis og á hönnun grunnvefsíðu (_Boilerplate_). 
 - Hvernig hægt er að nota breytur í CSS stílsíðu.
-- Hanna form og töflur í HTML
+- Hanna form og töflur í HTML.
+- Nota flóknar stílsetningar og búa til SVG-lógó og tákn fyrir vef.
 
 Þegar komið er að því að hanna vef með skipulögðum hætti er gott að geta stuðst við grunnkerfi þar sem búið er að hanna alla grunnþætti sem nota þarf í vef. Þar má nefna grindakerfi, sveigjanlega hönnun, litaval og leturnotkun.
 
-Fyrir valinu er **Pico** stílsíðusafnið sem hægt er að nota án sérsniðinna klasa. Við kynnum okkur safnið og aðlögum að okkar eigin hönnun. Skoðum fyrst hvernig er hægt að nota safnið.
+Í verkefninu sameinast efni um veframma, flóknar stílsetningar og SVG. Notaðu skipulag og forhönnun úr verkefni 1 sem grunn að vefnum. Fyrir veframma er notað **Pico**, sem hægt er að aðlaga án sérsniðinna klasa.
 
 - [Pico stílsíðusafn (_CSS Framework_)](https://picocss.com/docs)
 
-## Verkefni 1
+## Veframmi með Pico
 
 Búum til vefsíðu og tengjum Pico safnið við síðuna. Við sækjum allan [_Pico_ pakkann](https://github.com/picocss/pico/archive/refs/heads/main.zip) af vefnum þeirra. Setjum innihaldið á okkar þróunarsvæði  og skoðum hvað hægt er að gera með stílsafninu. 
 
@@ -42,13 +43,13 @@ Pico kemur með einfalt dálkakerfi og viðmiðunarkerfi (_@media breakpoints_).
 
 ### Sérstillingar
 
-1. Náðu í aðra leturgerð af fonts.google.com og settu hana í staðinn fyrir leturgerðina en notuð er í Pico safninu. 
+1. Náðu í aðra leturgerð af fonts.google.com og notaðu hana í stað leturgerðarinnar sem Pico notar sjálfgefið.
 
 - [CSS variables](https://picocss.com/docs/css-variables)
 
 #### Mynd á forsíðu
 
-- Veldu mynd úr myndasafni (_frjálst val_) og hafðu hana í þremur mismunandi stærðum (í VEFÞ1VG05AU, verkefni 6 var farið í myndvinnslu með Photopea appinu )
+- Veldu mynd úr myndasafni (_frjálst val_) og hafðu hana í þremur mismunandi stærðum. Í fyrri vefáfanga hefur verið fjallað um myndvinnslu með Photopea.
 - Settu forsíðumyndina í vefsíðuna í ` picture ` tagið og hafðu myndina í þremur stærðum
   - **Large**
   - **Medium**
@@ -70,7 +71,7 @@ Skipulag html  töflu er með ósveigjanlegu sniði nema farið sé í sérniðn
 
 ![töflumynd](myndir/laptops2.jpg)
 
-Í farsímaskjáum á taflan að aðlagast skjástærð. [Tafla gerð sveigjanleg með CSS](Námsefni-1/tablemix.css)
+Í farsímaskjáum á taflan að aðlagast skjástærð. [Dæmi um sveigjanlega töflu með CSS](Námsefni-pico/tablemix.css)
 
 ![töflumynd 2](myndir/smallTable.JPG)
 
@@ -91,6 +92,10 @@ Setjið skráningarform inn á vefinn ykkar, hafið samræmi í útliti formsins
   - textarea
  
 - [Sjá nánar á Pico CSS Form](https://picocss.com/docs/forms)
+
+## Flóknar stílsetningar og SVG
+
+Notaðu flóknar CSS-stílsetningar þar sem þær hjálpa til við útlit og virkni vefsins. Búðu einnig til einfalt SVG-lógó og veldu tákn sem henta efnisyfirliti og tenglum. Sjá leiðbeiningar og dæmi í [efni um SVG og táknletur](<Flókin stílbrögð/Námsefni-3/README.md>) og [flóknar stílsetningar](Complex-styles.md).
   
 #### Réttritun (_validation_)
 Þegar smellt er á hnappinn (_input type:submit_) í skráningarforminu þá athugar (_validate_) vafrinn hvort texti sé rétt skráður í innsláttarreiti (_input_). Ef textinn uppfyllir ekki þau skilyrði sem eiga við þá á ekki að vera hægt að senda upplýsingar frá vefsíðunni (en ef allt er í lagi þá sendum við innsláttinn út í bláinn). 
@@ -164,6 +169,6 @@ _Gangi þér vel_
 
 #### Video, verkefni áfangans útskýrð í máli og myndum
 
-* [VEFÞ2VH05AU - video](https://vefhonnun.github.io/video/)
+* [Myndbönd um VEFÞ2VH05BU](https://vefhonnun.github.io/video/)
 
 
