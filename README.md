@@ -20,24 +20,22 @@
 | 5 | SVG vigurteikningar | Ink-Scape | Tákn/logo búið til | Leturtákn - Icomoon | 
 | 6 | Kvikun | Transform - transition | @keyframe animation | **Stöðpróf 20%** |
 | 7 - 8 | Hópverkefni  | Framleiðsla | Framleiðsla | Framleiðsla |  
-| 9 | Frágangur | Vefur á Github.io | **Einsklingsmat 20%** | **Lokaverkefni kynning** |
+| 9 | Frágangur | Vefur á Github.io | **Einsklingsmat 20%** | **Lokaverkefni kynning 20%** |
 
 ### Verklýsing
 
-1. verkefni. Nemendur setja upp veframma (_web framework_) 
-   - litaþema, grid, töflur og form 
-1. verkefni. Efnisyfirlit er sett í fellilista og spretti gluggi búinn til 
-1. verkefni. Unnið er með SVG teikningar og leturtáknsafn búið til 
-1. verkefni. Kvikun, CSS _transition, transform & @keyframe_ 
+1. verkefni. Nemendur eiga að búa til vef fyrir fyrirtæki. Það þarf að afla gagna, skipuleggja vefinn og gera tillögu að útliti vefsins.
+1. Nemendur setja upp veframma (_web framework_) , grid, töflur og form. Efnisyfirlit er sett í fellilista.
+1. verkefni. Unnið er með SVG teikningar og leturtáknsafn búið til. Kvikun, CSS _transition, transform & @keyframe_ 
 1. verkefni. Vefur fyrir viðburð. 
-   * Efni vefs er valsfrjálst, nemendur þurfa að:
+   * Hópverkefni, 2 eða 3 nemendur vinna saman:
       * safna saman texta og myndum sem hægt er að nota
       * ákveða litaþema og leturval vefs (_Style-tyle_)
       * búa til vefkort (_Site-map_) 
       * leiðakerfi (_Wire-frame_)
-1. verkefni. Vefur fyrir viðburð. 
+      * verkefnið á að vera vefsíða fyrir viðburð. 
       * framleiðsla og frágangur
-      * Vefur er birtur á https://(user).github.io/(subdomain)
+      * Vefur er birtur á internetinu
    
 #### Bjargir
 
