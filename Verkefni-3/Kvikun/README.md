@@ -1,44 +1,36 @@
-# Vefur fyrir viðburð
+# Efni og skipulag vefs
 
-Þessi lýsing er hluti af [verkefni 3](../README.md), þar sem unnið er með viðburðavef og CSS-kvikun. Skipulag og forhönnun úr verkefni 1 má nýta áfram og aðlaga að viðburðinum.
+Þetta er viðbótarefni við [verkefni 3](../README.md) um efnisöflun og skipulag vefs. Notaðu viðfangsefni að eigin vali; þetta er ekki sérstakt viðburðaverkefni. Nánari leiðbeiningar um skipulagningu og forhönnun eru í [námsefni verkefnis 1](<../../Verkefni-1/Undirbúningur og skipulagning/Námsefni-1/README.md>).
 
 > „Áætlanir eru einskis virði, en skipulagning skiptir öllu máli.“ <br> _Dwight Eisenhover_
 
 ### Markmið:
 
-* Nemendur eiga að geta undirbúið og skipulagt gerð kynningarvefs. 
-* Nemendur finna eigið efni og myndir til að nota í lokaverkefninu
+* Nemendur geta undirbúið og skipulagt gerð kynningarvefs.
+* Nemendur geta fundið og valið efni sem hæfir viðfangsefninu.
 
 ### Undirbúningur og skipulagning
 
-1. Efni og umfjöllun er _frjáls*_. 
-1. Viðburður á einhverjum tilteknum tíma
-   - Kynningarvefur um viðburð, þjónustu eða vöru
-1. Það á að vera möguleiki á að kaupa miða eða panta vöru
-1. Dagskrá eða þjónusta sem er í boði
-1. Það er kostur ef einhver söluhvati er á vefnum sem viðskiptavinir geta tekið þátt í
-   - gerið ráð fyrir samskiptaformi til að skrá sig til þátttöku í leik
+1. Veldu efni sem hentar kynningarvef, þjónustuvef eða upplýsingavef.
+1. Skilgreindu tilgang vefsins og hvaða upplýsingar gestir þurfa að finna.
+1. Ákveddu hvaða samskipti eða aðgerðir eiga við, til dæmis fyrirspurn, skráning eða pöntun.
 
 ### Efnisöflun
 
 > Skrifaðu niður hvað á að koma fram á vefnum 
 
-* Upplýsingar um viðburði, vöru og/eða þjónustu
-* Söluhvati, leikur eða happadrætti
-* Dagskrá, þjónusta eða vörulisti í boði (tafla)
-* Pöntunarform eða skráningarfom
-  * Stutt lýsing á hvernig samskipti eiga að vera á milli notanda og vefs.
-* Samskiptaform - spjallrás
-  * _í lokaverkefninu á aðeins að hanna útlit forms - engin forritun_
-* Upplýsingar um fyrirtækið sem stendur að sýningunni
+* Texti og upplýsingar sem tengjast viðfangsefninu
+* Myndir eða annað myndefni sem þú hefur heimild til að nota
+* Ef við á: tafla, skráningarform, pöntunarform eða aðrar gagnlegar aðgerðir
+* Upplýsingar um þann aðila eða tilgang sem vefurinn kynnir
 
 #### Undirbúningsgögn
 
-1. Skipurit - _"SiteMap"_
-1. Tengirit - _"WireFrame"_
-1. Stílbragð - _Style tyle_
+1. Skipurit (_site map_)
+1. Tengirammi (_wireframe_)
+1. Stílbragð (_style tile_)
 
-[Sjá nánar](Námsefni-5/README.md)
+[Sjá nánar um skipulagningu og frumgerð](<../../Verkefni-1/Undirbúningur og skipulagning/Námsefni-1/README.md>)
 
 ### Námsmat 5%
 
@@ -52,7 +44,7 @@
 
 ### Verkefnaskil
 
-- Skilaðu undirbúningsgögnum með öðrum skilum í **Verkefni 3** í Canvas.
+- Skilaðu viðeigandi efnis- og skipulagsgögnum með öðrum skilum í **Verkefni 3** í Canvas.
 
 #### _Einkunn verður birt í Canvas_
 

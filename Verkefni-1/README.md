@@ -5,7 +5,21 @@ Nemendur geta skipulagt vefverkefni og forhannað vef áður en forritun hefst. 
 
 ### Verkefnalýsing
 
-Hér þarf að koma ákveðin kröfulýsing frá fyrirtæki sem óskar eftir hönnun á vef ...
+Veldu eina af eftirfarandi þremur kröfulýsingum. Þú ert vefhönnuður sem færð verkefni frá viðskiptavini. Markmið þessa verkefnis er að skilja þarfir viðskiptavinarins og skila skipulagðri forhönnun áður en forritun hefst.
+
+#### 1. Tónleikar
+
+„Við höldum tónleika og viljum vef sem hjálpar fólki að finna allar helstu upplýsingar og kaupa miða. Vefurinn þarf að sýna dagsetningu, tímasetningar, tónleikastað, dagskrá eða flytjendur, miðaverð og skýran tengil á miðasölu. Einnig viljum við upplýsingar um aðstandendur og leið til að senda okkur fyrirspurn. Útlitið á að endurspegla stemningu tónleikanna og virka vel í síma.“
+
+#### 2. Tölvuleikjakynning
+
+„Við erum að kynna nýjan tölvuleik og þurfum vef sem vekur áhuga á honum. Gestir eiga að geta séð stutta kynningu á leiknum, helstu eiginleika hans, hvaða tæki eða leikjatölvur hann styður og hvenær hann kemur út. Við viljum geta sýnt skjáskot eða myndband, tengla þar sem hægt er að fylgjast með leiknum eða skrá áhuga og svör við algengum spurningum. Útlitið á að passa við sérkenni leiksins án þess að gera upplýsingarnar erfiðar að finna.“
+
+#### 3. Jeppaferð á jökul
+
+„Við bjóðum upp á jeppaferðir á jökul og viljum kynningarvef sem hjálpar gestum að velja ferð og undirbúa sig. Á vefnum þurfa að koma fram lengd ferðar, brottfararstaður, hvað er innifalið, hvað þátttakendur þurfa að taka með sér og upplýsingar um öryggi og aðstæður. Gestir eiga að geta sent fyrirspurn eða óskað eftir bókun. Vefurinn þarf að virka vel í síma og gera næstu skref skýr.“
+
+Veldu eina lýsingu og túlkaðu þarfir viðskiptavinarins. Ekki þarf að forrita vefinn í þessu verkefni; áherslan er á rannsókn, skipulagningu og forhönnun.
 
 1. **Hugmynd og markmið:** Lýstu tilgangi vefsins, hverjir muni nota hann og hvað notendur eiga að geta gert eða fundið.
 1. **Gagnaöflun:** Safnaðu saman texta, myndum og öðrum upplýsingum sem eiga heima á vefnum. Skráðu hvaðan efnið kemur og gakktu úr skugga um að þú hafir heimild til að nota það.
@@ -37,10 +51,10 @@ _Gangi þér vel_ 😊
 
 #### Bjargir
 
-* [Hugmyndavinna](../Verkefni-3/Kvikun/Námsefni-5/hugmyndavinna/README.md)
-* [Skipulagning og undirbúningur](../Verkefni-3/Kvikun/Námsefni-5/Skipulagning/README.md)
-* [Viðmótshönnun og frumgerð](../Verkefni-3/Kvikun/Námsefni-5/Frumhönnun/README.md)
-* [Frágangur](<Undirbúningur og skipulagning/Frágangur/README.md>)
+* [Hugmyndavinna](<Undirbúningur og skipulagning/Námsefni-1/hugmyndavinna/README.md>)
+* [Skipulagning og undirbúningur](<Undirbúningur og skipulagning/Námsefni-1/Skipulagning/README.md>)
+* [Viðmótshönnun og frumgerð](<Undirbúningur og skipulagning/Námsefni-1/Frumhönnun/README.md>)
+* [Frágangur](../Verkefni-4/Frágangur/README.md)
 * [Uppsetning vefs á GitHub Pages](../Verkefni-4/uppsetning-github.io/README.md)
 
 

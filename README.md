@@ -8,10 +8,10 @@ Námskeiðinu er skipt í fjögur verkefni sem byggjast hvert á öðru. Fyrst e
 
 Nemendur vinna að verkefnum sínum með aðstoð gervigreindar. Kynntar eru viðurkenndar starfsaðferðir við notkun gervigreindar í viðmótshönnun.
 
-1. [Verkefni 1](Verkefni-1/) Undirbúningur, skipulagning og forhönnun vefs.
-1. [Verkefni 2](Verkefni-2/) Veframmi, töflur, form, flókin stílbrögð og SVG.
-1. [Verkefni 3](Verkefni-3/) Viðburðavefur og kvikun með CSS.
-1. [Verkefni 4](Verkefni-4/) Hópverkefni: framleiðsla og birting vefs.
+1. [Verkefni 1](Verkefni-1/) Veljið eina af þremur kröfulýsingum og vinnið skipulag og forhönnun fyrir viðskiptavin.
+1. [Verkefni 2](Verkefni-2/) Almenn fagurfræðileg og tæknileg útfærsla: veframmi, töflur, form, stílsetningar og SVG.
+1. [Verkefni 3](Verkefni-3/) Almennar tæknilausnir og kvikun með CSS.
+1. [Verkefni 4](Verkefni-4/) Hópverkefni: nemendur velja viðfangsefni, fullgera vef og birta hann.
 
 ## Námsáætlun
 
@@ -32,10 +32,10 @@ Nemendur vinna að verkefnum sínum með aðstoð gervigreindar. Kynntar eru vi�
 
 ### Verklýsing
 
-1. **Verkefni 1 – Skipulagning og forhönnun:** Veljið fyrirtæki, félag eða þjónustu og skilgreinið markmið vefsins og markhóp. Safnið saman efni, skipuleggið það í skipurit og leiðakerfi, ákveðið útlitsstefnu og útbúið frumgerð áður en forritun hefst.
-1. **Verkefni 2 – Tæknilegur grunnur vefs:** Útfærið vef með veframma. Notið sveigjanlegt dálkaskipulag, töflur, form, CSS-breytur og flóknar stílsetningar. Bætið við SVG-lógói og táknum eftir verkefnalýsingu.
-1. **Verkefni 3 – Viðburðavefur og kvikun:** Vinnið áfram með skipulagsgögn og vefhönnun fyrir viðburð. Notið CSS `transition`, `transform` og `animation` til að bæta kvikun við vefinn.
-1. **Verkefni 4 – Hópverkefni:** Tveir eða þrír nemendur vinna saman að fullunnum vef fyrir viðburð. Safnið efni, skipuleggið útlit og innihald, vinnið vefinn, gangið frá honum og birtið á internetinu.
+1. **Verkefni 1 – Skipulagning og forhönnun:** Veljið eina af þremur kröfulýsingum viðskiptavina og skilgreinið markmið, markhóp og efnisþarfir. Skilið skipuriti, tengiramma, stílbragði og frumgerð áður en forritun hefst.
+1. **Verkefni 2 – Fagurfræðilegar og tæknilegar lausnir:** Kynnið ykkur og beitið almennum aðferðum við vefhönnun, þar á meðal veframma, sveigjanlegu skipulagi, formum, töflum, CSS-stílsetningum og SVG.
+1. **Verkefni 3 – Tæknileg útfærsla og kvikun:** Skoðið almennar tæknilausnir fyrir vefi og notið CSS `transition`, `transform` og `animation` til að skapa skýra og aðgengilega kvikun.
+1. **Verkefni 4 – Hópverkefni:** Tveir eða þrír nemendur velja sjálfir viðfangsefni, skipuleggja og hanna vef um það, fullgera vefinn og birta á internetinu.
    
 #### Bjargir
 

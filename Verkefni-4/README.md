@@ -1,8 +1,8 @@
 # Hópverkefni
 
-Tveir eða þrír nemendur vinna saman að vef fyrir viðburð. Skipuleggið vinnuna með verkáætlun og byggið á forhönnun, efnisöflun og tæknilegri vinnu úr fyrri verkefnum.
+Tveir eða þrír nemendur velja sjálfir viðfangsefni og vinna saman að vef um það. Viðfangsefnið getur til dæmis verið fyrirtæki, þjónusta, áhugamál, vara eða viðburður. Skipuleggið vinnuna með verkáætlun og nýtið forhönnun, efnisöflun og tæknilega þekkingu úr fyrri verkefnum.
 
-Vefurinn á að kynna viðburðinn á skýran og aðgengilegan hátt. Safnið saman texta og myndum sem þið hafið heimild til að nota, ákveðið lita- og leturval og ljúkið hönnun og virkni vefsins. Prófið síðurnar í mismunandi skjástærðum, gangið frá skrám og birtið vefinn á internetinu.
+Skilgreinið markhóp og tilgang vefsins og kynnið viðfangsefnið á skýran og aðgengilegan hátt. Safnið saman texta og myndum sem þið hafið heimild til að nota, ákveðið lita- og leturval og ljúkið hönnun og virkni vefsins. Prófið síðurnar í mismunandi skjástærðum, gangið frá skrám og birtið vefinn á internetinu.
 
 ### Verkefnaskil
 

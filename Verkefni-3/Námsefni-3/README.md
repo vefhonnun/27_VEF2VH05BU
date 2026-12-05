@@ -106,7 +106,7 @@ Nú er hægt að stjórna því hvort kvikun sé í gangi í vöfrum eða ekki �
 
 Í Windows 11 er hægt að velja um hvort kvikun sé virk eða ekki
 
-![Win-11](Accessibility-VisualEffects.png)
+![Win-11](img/Accessibility-VisualEffects.png)
 
 Sjá nánar á: https://web.dev/articles/prefers-reduced-motion
 

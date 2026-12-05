@@ -2,7 +2,7 @@
 
 Vigurteikning er XML vektormyndasnið til að skilgreina tvívíddar grafík. Vigurteikningar eru notaðar í öllum leturgerðum (_fonts_) í tölvunni þinni og flest táknin sem þú sérð í símanum þínum eru vigurteikningar.
 
-![SVG lógó](Námsefni-3/SVG-symbol/Logo-200.svg)
+![SVG lógó](../SVG-symbol/Logo-200.svg)
 
 Búið til einfalt SVG firmamerki (logo),  og setjið það inn á vefsíðu. Firmamerkið á að  vera staðsett efst á vefsíðunni. Látið lógóið skalast eftir viðmiðunarmörkum (breakpoints) í stílsíðu. 
 
@@ -22,7 +22,7 @@ Setjið saman ykkar eigið táknletur (icon fonts). Það er hægt að gera þa�
 _Veljið tákn sem passa við ykkar efnisyfirlit_
 
 <!-- mynd hér í vinnslu -->
-- [Námsefni](Námsefni-3/README.md)
+- [Námsefni um SVG og táknletur](../SVG.md)
 
 ### Námsmat 5%:  
 

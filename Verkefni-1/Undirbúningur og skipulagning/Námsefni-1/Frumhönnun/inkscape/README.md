@@ -8,7 +8,7 @@ Inkscape teikniforritið hentar vel til að búa til frumgerð að litlum vef.
 
 Síðan búum við til síðu í _Inkscape_ sem sýnir uppbyggingu vefsins með réttri litasamsetningu. Myndir er tómir rammar og textinn er "_dummy_" texti. Í þeirri vinnu getum við breytt og bætt hönnunina þannig að þegar frumgerðin er tilbúin þá er útlit og skipulag vefsins klárt í mismunandi skjástærðum. 
 
-![1280](svg/prototype1280x3200-OUT.svg)
+![1280](../svg/prototype1280x3200-OUT.svg)
 
 ### Inkscape stillingar
 

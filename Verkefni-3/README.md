@@ -1,10 +1,10 @@
-# Viðburðavefur og kvikun
+# Kvikun og tæknileg útfærsla
 
-Í þessu verkefni er unnið áfram með forhönnun og efni vefsins. Notaðu skipulag og frumgerð úr verkefni 1 sem grunn, eða uppfærðu þau fyrir viðburðavef. Sameinaðu hér vinnu við gerð viðburðavefs og CSS-kvikun.
+Verkefnið fjallar almennt um tæknilegar lausnir og kvikun á vef. Notaðu vef eða frumgerð að eigin vali og veldu kvikun sem styður við efni og notkun vefsins. Gættu þess að hreyfing sé skýr, hófstillt og taki mið af aðgengi.
 
-### Viðburðavefur
+### Hönnun og kvikun
 
-Skilgreindu viðburðinn og markhóp hans. Safnaðu saman texta og myndum, skipuleggðu efnið og tryggðu að útlit, litir og letur styðji við markmið vefsins. Notaðu [leiðbeiningar um hugmyndavinnu, skipulag og frumgerð](Kvikun/Námsefni-5/README.md) til að yfirfara skipurit, tengiramma, stílbragð og frumgerð áður en þú heldur áfram með vefinn.
+Skoðaðu hugmyndavinnu, skipulag og frumgerð í [námsefni verkefnis 1](<../Verkefni-1/Undirbúningur og skipulagning/Námsefni-1/README.md>) ef þú þarft að rifja upp undirbúning vefs. Veldu svo tæknilegar lausnir sem henta því viðfangsefni sem þú ert að vinna með.
 
 ### Kvikun
 
@@ -17,7 +17,7 @@ Notaðu eftirfarandi CSS-eigindi eftir þörfum:
 
 Bættu tilkynningu við vefsíðuna sem þú hefur unnið með í verkefni 2. Láttu hana renna yfir skjáinn frá hægri til vinstri.
 
-- [Sjá nánari umfjöllun hér](Námsefni-4/README.md)
+- [Sjá nánari umfjöllun um CSS-kvikun](Námsefni-3/README.md)
 - [Dæmi á W3Schools](https://www.w3schools.com/css/css3_animations.asp)
 
 ### Myndasýning (_Slideshow_)
@@ -28,11 +28,11 @@ Bættu tilkynningu við vefsíðuna sem þú hefur unnið með í verkefni 2. L�
 
 Settu viðbragðshreyfingu á hnapp í formið á forsíðunni
 
-- [Sjá nánar um transition og transform](Námsefni-4/transition-form.md)
+- [Sjá nánar um transition og transform](Námsefni-3/transition-form.md)
 - [Safn, animista.net/](https://animista.net/) (nýtt)
 - [Safn, animate.style](https://animate.style/)
 
-> Hér er síðan nánari umfjöllun um hvernig ["Cubic Bezier" kúrfan virkar](Námsefni-4/CSS-Cubic-Bezier.md)
+> Hér er síðan nánari umfjöllun um hvernig ["Cubic Bezier" kúrfan virkar](Námsefni-3/CSS-Cubic-Bezier.md)
 
 ### Spunatákn (_spinner_) 
 
@@ -43,9 +43,9 @@ Búðu til þitt eigið SVG spunatákn (_Spinner_), þú getur notað CSS kvikun
 Tengdu stóra mynd við vefsíðu og bættu við kviktákni sem birtist á meðan myndin er að hlaðast inn í vafrann. 
 Yfirleitt er Wi-Fi tengingar góðar hér á höfuðborgarsvæðinu svo til að sjá spunatáknið verðum við að stilla vafrann á **"Slow 4G"** tengingu til að líkja eftir lélegu netsambandi. Farðu í ` Inspector > Network >` og veldu  [Slow 4G] úr [ _No trottling_ ] fellilistanum.
 
-![skýringarmynd](Námsefni-4/img/4g-trottling.jpg)
+![skýringarmynd](Námsefni-3/img/4g-trottling.jpg)
 
-- [Dæmi um spunatákn (_spinner_) sem birtist meðan mynd er að hlaðast í vafrann](Námsefni-4/ýmislegt/img-loader.html)
+- [Dæmi um spunatákn (_spinner_) sem birtist meðan mynd er að hlaðast í vafrann](Námsefni-3/ýmislegt/img-loader.html)
 - [Dæmi um hvernig hægt er að búa til spinner í SVG skjali](https://www.fffuel.co/svg-spinner/)
 
 #### Námsmat 5%
@@ -57,7 +57,7 @@ Yfirleitt er Wi-Fi tengingar góðar hér á höfuðborgarsvæðinu svo til að 
 
 #### Verkefnaskil
 
-Skilaðu vefsíðu og stílsíðum í **Verkefni 3** í Canvas sem **.zip** skrá. Láttu fylgja með skipulags- og forhönnunargögn sem þú hefur búið til eða uppfært fyrir viðburðavefinn.
+Skilaðu vefsíðu og stílsíðum í **Verkefni 3** í Canvas sem **.zip** skrá. Láttu fylgja með skipulags- og forhönnunargögn sem þú hefur búið til eða uppfært fyrir vefinn.
 
 #### Einkunn verður birt í Canvas
 

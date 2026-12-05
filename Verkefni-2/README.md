@@ -8,7 +8,7 @@
 
 Þegar komið er að því að hanna vef með skipulögðum hætti er gott að geta stuðst við grunnkerfi þar sem búið er að hanna alla grunnþætti sem nota þarf í vef. Þar má nefna grindakerfi, sveigjanlega hönnun, litaval og leturnotkun.
 
-Í verkefninu sameinast efni um veframma, flóknar stílsetningar og SVG. Notaðu skipulag og forhönnun úr verkefni 1 sem grunn að vefnum. Fyrir veframma er notað **Pico**, sem hægt er að aðlaga án sérsniðinna klasa.
+Verkefnið fjallar almennt um fagurfræðilegar og tæknilegar lausnir í vefhönnun. Notaðu þær lausnir sem henta viðfangsefninu þínu og skipulagi úr verkefni 1. Fyrir veframma er notað **Pico**, sem hægt er að aðlaga án sérsniðinna klasa.
 
 - [Pico stílsíðusafn (_CSS Framework_)](https://picocss.com/docs)
 
@@ -95,7 +95,7 @@ Setjið skráningarform inn á vefinn ykkar, hafið samræmi í útliti formsins
 
 ## Flóknar stílsetningar og SVG
 
-Notaðu flóknar CSS-stílsetningar þar sem þær hjálpa til við útlit og virkni vefsins. Búðu einnig til einfalt SVG-lógó og veldu tákn sem henta efnisyfirliti og tenglum. Sjá leiðbeiningar og dæmi í [efni um SVG og táknletur](<Flókin stílbrögð/Námsefni-3/README.md>) og [flóknar stílsetningar](Complex-styles.md).
+Notaðu flóknar CSS-stílsetningar þar sem þær hjálpa til við útlit og virkni vefsins. Búðu einnig til einfalt SVG-lógó og veldu tákn sem henta efnisyfirliti og tenglum. Sjá [leiðbeiningar um SVG og táknletur](SVG.md) og [flóknar stílsetningar](Complex-styles.md).
   
 #### Réttritun (_validation_)
 Þegar smellt er á hnappinn (_input type:submit_) í skráningarforminu þá athugar (_validate_) vafrinn hvort texti sé rétt skráður í innsláttarreiti (_input_). Ef textinn uppfyllir ekki þau skilyrði sem eiga við þá á ekki að vera hægt að senda upplýsingar frá vefsíðunni (en ef allt er í lagi þá sendum við innsláttinn út í bláinn). 
