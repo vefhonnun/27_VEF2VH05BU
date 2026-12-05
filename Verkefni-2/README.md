@@ -22,7 +22,7 @@ Búum til vefsíðu og tengjum Pico safnið við síðuna. Við sækjum allan [_
 1. Pico velur ljóst eða dökkt litaþema eftir því hvernig notandi stillir vafrann sinn
    - [Ljóst eða dökkt litaþema](https://picocss.com/docs/color-schemes)
 
-![dæmi](myndir/laptops.jpg)
+![dæmi](images/laptops.jpg)
 
 ### Letur
 
@@ -69,11 +69,11 @@ Skipulag html  töflu er með ósveigjanlegu sniði nema farið sé í sérniðn
 
 - [Pico CSS Tafla](https://picocss.com/docs/table)
 
-![töflumynd](myndir/laptops2.jpg)
+![töflumynd](images/laptops2.jpg)
 
-Í farsímaskjáum á taflan að aðlagast skjástærð. [Dæmi um sveigjanlega töflu með CSS](Námsefni-pico/tablemix.css)
+Í farsímaskjáum á taflan að aðlagast skjástærð. [Dæmi um sveigjanlega töflu með CSS](Pico-namsefni/tablemix.css)
 
-![töflumynd 2](myndir/smallTable.JPG)
+![töflumynd 2](images/smallTable.JPG)
 
 > Tabular Data &lt;td> er eina tagið sem er hannað til að sækja gögn af miðlara í hvert sinn sem vefsíða er opnuð, jafnvel þegar flett er á milli síðna. Það er mjög gagnlegt þegar um er að ræða upplýsingar sem þurfa að uppfærast daglega eða oftar.
 
@@ -95,7 +95,7 @@ Setjið skráningarform inn á vefinn ykkar, hafið samræmi í útliti formsins
 
 ## Flóknar stílsetningar og SVG
 
-Notaðu flóknar CSS-stílsetningar þar sem þær hjálpa til við útlit og virkni vefsins. Búðu einnig til einfalt SVG-lógó og veldu tákn sem henta efnisyfirliti og tenglum. Sjá [leiðbeiningar um SVG og táknletur](SVG.md) og [flóknar stílsetningar](Complex-styles.md).
+Notaðu flóknar CSS-stílsetningar þar sem þær hjálpa til við útlit og virkni vefsins. Búðu einnig til einfalt SVG-lógó og veldu tákn sem henta efnisyfirliti og tenglum. Sjá [leiðbeiningar um SVG og táknletur](SVG.md) og [flóknar stílsetningar](<Flókin stílbrögð/Complex-styles.md>).
   
 #### Réttritun (_validation_)
 Þegar smellt er á hnappinn (_input type:submit_) í skráningarforminu þá athugar (_validate_) vafrinn hvort texti sé rétt skráður í innsláttarreiti (_input_). Ef textinn uppfyllir ekki þau skilyrði sem eiga við þá á ekki að vera hægt að senda upplýsingar frá vefsíðunni (en ef allt er í lagi þá sendum við innsláttinn út í bláinn). 
