@@ -22,6 +22,10 @@
 | 7 - 8 | Hópverkefni  | Framleiðsla | Framleiðsla | Framleiðsla |  
 | 9 | Frágangur | Vefur á Github.io | **Einsklingsmat 20%** | **Lokaverkefni kynning 20%** |
 
+### Vinnuferli
+
+Nemendur vinna að verkefnum sínum með aðstoð gervigreindar. Kynntar eru viðurkenndar starfsaðferðir við notkun gerfigreindar í viðmótshönnun.
+
 ### Verklýsing
 
 1. verkefni. Nemendur eiga að búa til vef fyrir fyrirtæki. Það þarf að afla gagna, skipuleggja vefinn og gera tillögu að útliti vefsins.
