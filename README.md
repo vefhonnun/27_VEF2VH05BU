@@ -6,7 +6,7 @@ Námskeiðinu er skipt í fjögur verkefni sem byggjast hvert á öðru. Fyrst e
 
 #### Vinnuferli
 
-> Nemendur vinna að verkefnum sínum með aðstoð gervigreindar. Kynntar eru viðurkenndar starfsaðferðir við notkun hennar í viðmótshönnun.
+> Nemendur vinna að verkefnum sínum með [aðstoð gervigreindar](Verkefni-1/gervigreind.md). Kynntar eru viðurkenndar starfsaðferðir við notkun hennar í viðmótshönnun.
 
 1. [Verkefni 1](Verkefni-1/) Veljið eina af þremur kröfulýsingum og vinnið skipulag og forhönnun fyrir viðskiptavin.
 1. [Verkefni 2](Verkefni-2/) Almenn fagurfræðileg og tæknileg útfærsla: veframmi, töflur, form, stílsetningar og SVG.
