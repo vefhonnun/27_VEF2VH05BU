@@ -14,9 +14,11 @@ Skilgreinið markhóp og tilgang vefsins og kynnið viðfangsefnið á skýran o
 ### Námsmat
 
 - Vinnuframlag samkvæmt verkáætlun **20%**
-- Verkáætlun og skipulagning
-   - nánari útlistun hér ...  
-  
+  - Verkáætlun og skipulagning
+  - nánari útlistun hér ...
+
+---
+
 - Lokaafurð og kynning **25%**
 -	**7%** Innihald  
    	* SVG lógo er í &lt;header>
