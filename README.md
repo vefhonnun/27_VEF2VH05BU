@@ -38,7 +38,7 @@ Námskeiðinu er skipt í fjögur verkefni sem byggjast hvert á öðru. Fyrst e
 | 6 |  3 |Kvikun | Transform og transition | @keyframe animation | **Stöðupróf 20%** |
 | 7 | 4 | Hópverkefni | Verkáætlun/skipulagning | Lita-leturval | Frumhönnun |
 | 7 | 4 | Hópverkefni | Framleiðsla | Framleiðsla | Framleiðsla |
-| 9 | Frágangur | Vefur birtur á GitHub Pages | Einstaklingsmat 20% | Kynning lokaverkefnis 20% |
+| 9 |  4 | Frágangur | Vefur birtur á GitHub Pages | Einstaklingsmat 20% | Kynning lokaverkefnis 20% |
 
 ---
 
