@@ -17,6 +17,15 @@ Námskeiðinu er skipt í fjögur verkefni sem byggjast hvert á öðru. Fyrst e
 
 - [Námsáætlun og námsmat VEFÞ2VH05BU í Canvas](https://canvas.tskoli.is/)
 
+---
+
+### Verklýsing
+
+1. **Verkefni 1 – Skipulagning og forhönnun:** Veljið eina af þremur kröfulýsingum viðskiptavina og skilgreinið markmið, markhóp og efnisþarfir. Skilið skipuriti, tengiramma, stílbragði og frumgerð áður en forritun hefst.
+1. **Verkefni 2 – Fagurfræðilegar og tæknilegar lausnir:** Kynnið ykkur og beitið almennum aðferðum við vefhönnun, þar á meðal veframma, sveigjanlegu skipulagi, formum, töflum, CSS-stílsetningum og SVG.
+1. **Verkefni 3 – Tæknileg útfærsla og kvikun:** Skoðið almennar tæknilausnir fyrir vefi og notið CSS `transition`, `transform` og `animation` til að skapa skýra og aðgengilega kvikun.
+1. **Verkefni 4 – Hópverkefni:** Tveir eða þrír nemendur velja sjálfir viðfangsefni, skipuleggja og hanna vef um það, fullgera vefinn og birta á internetinu.
+
 ### Vikuáætlun
 
 | Vika | Tími 1  | Tími 2 | Tími 3 | Tími 4 | 
@@ -30,13 +39,8 @@ Námskeiðinu er skipt í fjögur verkefni sem byggjast hvert á öðru. Fyrst e
 | 7–8 | Hópverkefni | Framleiðsla | Framleiðsla | Framleiðsla |
 | 9 | Frágangur | Vefur birtur á GitHub Pages | Einstaklingsmat 20% | Kynning lokaverkefnis 20% |
 
-### Verklýsing
+---
 
-1. **Verkefni 1 – Skipulagning og forhönnun:** Veljið eina af þremur kröfulýsingum viðskiptavina og skilgreinið markmið, markhóp og efnisþarfir. Skilið skipuriti, tengiramma, stílbragði og frumgerð áður en forritun hefst.
-1. **Verkefni 2 – Fagurfræðilegar og tæknilegar lausnir:** Kynnið ykkur og beitið almennum aðferðum við vefhönnun, þar á meðal veframma, sveigjanlegu skipulagi, formum, töflum, CSS-stílsetningum og SVG.
-1. **Verkefni 3 – Tæknileg útfærsla og kvikun:** Skoðið almennar tæknilausnir fyrir vefi og notið CSS `transition`, `transform` og `animation` til að skapa skýra og aðgengilega kvikun.
-1. **Verkefni 4 – Hópverkefni:** Tveir eða þrír nemendur velja sjálfir viðfangsefni, skipuleggja og hanna vef um það, fullgera vefinn og birta á internetinu.
-   
 #### Bjargir
 
 [Vefhönnun wiki](https://github.com/vefhonnun/VEF2VH05BU/wiki)
