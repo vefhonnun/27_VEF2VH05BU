@@ -11,11 +11,13 @@ Skilgreinið markhóp og tilgang vefsins og kynnið viðfangsefnið á skýran o
 - Vefurinn skal vera aðgengilegur á `https://<notandi>.github.io/<undirlén>/`.
 - [Leiðbeiningar um birtingu á GitHub Pages](uppsetning-github.io/README.md).
 
-### Námsmat 40% 
+### Námsmat
 
-- Vinnuframlag samkvæmt verkáætlun 20%
-- Lokaafurð og kynning 20%
-
+- Vinnuframlag samkvæmt verkáætlun **20%**
+- Verkáætlun og skipulagning
+   - nánari útlistun hér ...  
+  
+- Lokaafurð og kynning **25%**
 -	**7%** Innihald  
    	* SVG lógo er í &lt;header>
     * Myndir og texti
