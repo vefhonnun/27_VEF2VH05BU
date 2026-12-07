@@ -28,15 +28,16 @@ Námskeiðinu er skipt í fjögur verkefni sem byggjast hvert á öðru. Fyrst e
 
 ### Vikuáætlun
 
-| Vika | Tími 1  | Tími 2 | Tími 3 | Tími 4 | 
-| --- | --- | --- | --- | --- | 
-| 1 | Verkefnaval | Gagnasöfnun | Skipurit (_site map_) | Tengirammi (_wireframe_) |
-| 2 | Letur- og litaval | Forhönnun | Frumgerð (_prototype_) | **Stöðupróf 20%** |
-| 3 | Veframmi | Töflur og sveigjanleg hönnun | Form | Formprófun |
-| 4 | CSS-breytur | Flóknar stílsetningar | Fellilisti | **Stöðupróf 20%** |
-| 5 | SVG-vigurteikningar | Inkscape | Lógó og táknletur | Verkefnavinna |
-| 6 | Kvikun | Transform og transition | @keyframe animation | **Stöðupróf 20%** |
-| 7–8 | Hópverkefni | Framleiðsla | Framleiðsla | Framleiðsla |
+| Vika | Verk | Tími 1  | Tími 2 | Tími 3 | Tími 4 | 
+| --- | --- | --- | --- | --- | --- |
+| 1 | 1 | Verkefnaval | Gagnasöfnun | Skipurit (_site map_) | Tengirammi (_wireframe_) |
+| 2 | 1 | Letur- og litaval | Forhönnun | Frumgerð (_prototype_) | **Stöðupróf 20%** |
+| 3 | 2 | Veframmi | Töflur og sveigjanleg hönnun | Form | Formprófun |
+| 4 | 2 | CSS-breytur | Flóknar stílsetningar | Fellilisti | **Stöðupróf 20%** |
+| 5 | 3 | SVG-vigurteikningar | Inkscape | Lógó og táknletur | Verkefnavinna |
+| 6 |  3 |Kvikun | Transform og transition | @keyframe animation | **Stöðupróf 20%** |
+| 7 | 4 | Hópverkefni | Verkáætlun/skipulagning | Lita-leturval | Frumhönnun |
+| 7 | 4 | Hópverkefni | Framleiðsla | Framleiðsla | Framleiðsla |
 | 9 | Frágangur | Vefur birtur á GitHub Pages | Einstaklingsmat 20% | Kynning lokaverkefnis 20% |
 
 ---
