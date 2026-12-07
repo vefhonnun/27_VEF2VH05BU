@@ -49,4 +49,4 @@ Við kóðun má bæta við skýrum mörkum, til dæmis: *„Breyttu aðeins `in
 - [NIST AI Risk Management Framework Playbook](https://airc.nist.gov/airmf-resources/playbook/) — leiðir til að greina, meta og stýra áhættu við notkun AI.
 - [OpenAI: Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) og [Anthropic: Prompt engineering overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — ráð um skýrar fyrirmælingar, árangursviðmið og prófanir.
 
-**Góð þumalputtaregla:** Látið AI hjálpa ykkur að hugsa betur — en látið ekki AI taka ábyrgð á því hvort niðurstaðan sé sönn, nothæf, aðgengileg eða réttilega eignuð.
+> **Til umhugsunar:** Látið gervigreind aðstoða ykkur— en ekki láta gervigrgeindina taka ábyrgð á því hvort niðurstaða sé sönn, nothæf eða réttilega eignuð.
