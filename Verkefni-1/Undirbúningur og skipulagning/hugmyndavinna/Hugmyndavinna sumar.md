@@ -1,10 +1,8 @@
-# Hugmyndavinna
+# Sólstöðuhátíð við heimskautsbaug
 
-Hér er sýnishorn af hvað hægt er að fjalla um. Það má nota þennan texta sem grunn undir lokaverkefni, breytið og bætið umfjöllunarefnið að eigin smekk. _Gerið svo vel._
+Hér er sýnishorn af hvað hægt er að fjalla um. 
 
 ![svg friðarlógó](Peace.svg)
-
-## Sólstöðuhátíð við heimskautsbaug
 
 ### Bættu við uppáhalds hljómsveit/tónlistarmanni þínum í hátíðardagskrána (Q).
 
