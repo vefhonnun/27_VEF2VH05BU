@@ -1,17 +1,5 @@
 # Hugmyndavinna
 
-Eins og fram kemur í verklýsingu er _efnisval frjálst_, gott er að byrja snemma að finna hugmynd að lokaverkefninu. 
-
-Github býður upp á að nota verkefna- og skipulagstól sem nefnist ` Projects `. Það fylgir öllum Github geymslum (_repositories_). 
-
-![projects](project.jpg)
-
-Safnið saman hugmyndum, texta og myndum. Veljið síðan úr bestu hugmyndina þegar nær dregur að undirbúningsvinnunni.
-
-![project2](project2.jpg)
-
----
-
 Hér er sýnishorn af hvað hægt er að fjalla um. Það má nota þennan texta sem grunn undir lokaverkefni, breytið og bætið umfjöllunarefnið að eigin smekk. _Gerið svo vel._
 
 ![svg friðarlógó](Peace.svg)
