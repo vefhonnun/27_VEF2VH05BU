@@ -18,6 +18,7 @@ Notaðu eftirfarandi CSS-eigindi eftir þörfum:
 Bættu tilkynningu við vefsíðuna sem þú hefur unnið með í verkefni 2. Láttu hana renna yfir skjáinn frá hægri til vinstri.
 
 - [Sjá nánari umfjöllun um CSS-kvikun](Námsefni-3/README.md)
+- [Kvikun með @keyframes og dæmum](Námsefni-3/keyframes.md)
 - [Dæmi á W3Schools](https://www.w3schools.com/css/css3_animations.asp)
 
 ### Myndasýning (_Slideshow_)
@@ -29,6 +30,7 @@ Bættu tilkynningu við vefsíðuna sem þú hefur unnið með í verkefni 2. L�
 Settu viðbragðshreyfingu á hnapp í formið á forsíðunni
 
 - [Sjá nánar um transition og transform](Námsefni-3/transition-form.md)
+- [CSS transform með dæmum](Námsefni-3/transform.md)
 - [Safn, animista.net/](https://animista.net/) (nýtt)
 - [Safn, animate.style](https://animate.style/)
 

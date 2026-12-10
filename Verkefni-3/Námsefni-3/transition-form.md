@@ -1,5 +1,7 @@
 # CSS transition og transform
 
+Sjá einnig [sérstaka umfjöllun um transform með dæmum](transform.md) og [kvikun með @keyframes](keyframes.md).
+
 CSS **transition** er einfaldasta leiðin til að búa til hreyfingu í CSS. Hún sér um að brúa bilið á milli tveggja gilda þegar eiginleika staks er breytt, þannig að breytingin gerist **mjúklega** yfir ákveðinn tíma í stað þess að gerast samstundis.
 
 Hér er það sem þú þarft að vita:

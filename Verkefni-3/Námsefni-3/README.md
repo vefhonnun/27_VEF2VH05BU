@@ -1,5 +1,7 @@
 # Kvikun (animation)
 
+Nánari umfjöllun með dæmum: [CSS transform](transform.md) og [kvikun með @keyframes](keyframes.md).
+
 CSS kvikun (**animation**) er leið til að láta HTML-stök breytast úr einu útliti yfir í annað á ákveðnum tíma. Ólíkt einföldum „transition“ (sem þarf kveikju eins og músarsmell), getur CSS animation keyrt sjálfkrafa og verið mjög flókin.
 
 Hér eru tveir meginhlutar sem þarf til að búa til kvikun:
