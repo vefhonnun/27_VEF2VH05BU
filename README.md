@@ -8,10 +8,10 @@ Námskeiðinu er skipt í fjögur verkefni sem byggjast hvert á öðru. Fyrst e
 
 > Nemendur vinna að verkefnum sínum með [aðstoð gervigreindar](Verkefni-1/gervigreind.md). Kynntar eru viðurkenndar starfsaðferðir við notkun hennar í viðmótshönnun.
 
-1. [Verkefni 1](Verkefni-1/) Veljið eina af þremur kröfulýsingum og vinnið skipulag og forhönnun fyrir viðskiptavin.
-1. [Verkefni 2](Verkefni-2/) Almenn fagurfræðileg og tæknileg útfærsla: veframmi, töflur, form, stílsetningar og SVG.
-1. [Verkefni 3](Verkefni-3/) Almennar tæknilausnir og kvikun með CSS.
-1. [Verkefni 4](Verkefni-4/) Hópverkefni: nemendur velja viðfangsefni, fullgera vef og birta hann.
+1. [Verkefni](Verkefni-1/) Veljið eina af þremur kröfulýsingum og vinnið skipulag og forhönnun fyrir viðskiptavin.
+1. [Verkefni](Verkefni-2/) Almenn fagurfræðileg og tæknileg útfærsla: veframmi, töflur, form, stílsetningar og SVG.
+1. [Verkefni](Verkefni-3/) Almennar tæknilausnir og kvikun með CSS.
+1. [Verkefni](Verkefni-4/) Hópverkefni: nemendur velja viðfangsefni, fullgera vef og birta hann.
 
 ## Námsáætlun
 
