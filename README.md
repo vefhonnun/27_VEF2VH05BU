@@ -1,7 +1,5 @@
 # Vefhönnun
 
-## VEFÞ2VH05BU
-
 #### Verkefnaskipan
 
 Námskeiðinu er skipt í fjögur verkefni sem byggjast hvert á öðru. Fyrst er unnið að skipulagningu og forhönnun, síðan að tæknilegum grunnþáttum vefs, kvikun og að lokum hópverkefni þar sem vefur er fullgerður og birtur.
