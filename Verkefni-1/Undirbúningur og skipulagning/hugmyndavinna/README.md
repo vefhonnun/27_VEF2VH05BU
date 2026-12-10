@@ -7,7 +7,7 @@
 
 1. Eftir að hafa ákveðið hvað efni á að vinna með þá er hægt að nota gervigreindina til aðstoðar við textagerð og heimildavinnu.
 1. **Copilot** er hluti af Visual Studio Code og kemur að góðu gagni í undirbúningsvinnunni.  Það er að sjálfsögðu í lagi að nota aðra gerð af AI.
-1. Þegar skipun (_promt_) er skráð í Copilot er skynsamlegt að setja skipanir inn skipulega og aðskilja þær með **,**
+1. Þegar skipun (_promt_) er skráð í Copilot er skynsamlegt að setja skipanir inn skipulega og aðskilja þær með **, eða .**
 
 Dæmi:
 
