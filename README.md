@@ -42,6 +42,8 @@ Námskeiðinu er skipt í fjögur verkefni sem byggjast hvert á öðru. Fyrst e
 
 > Nemendur vinna að verkefnum sínum með [aðstoð gervigreindar](Verkefni-1/gervigreind.md). Kynntar eru viðurkenndar starfsaðferðir við notkun hennar í viðmótshönnun.
 
+> Í lok hvers verkefnis er skriflegt próf tekið í lokuðu prófakerfi Canvas að undanskildu hópverkefninu.
+
 ---
 
 #### Bjargir
