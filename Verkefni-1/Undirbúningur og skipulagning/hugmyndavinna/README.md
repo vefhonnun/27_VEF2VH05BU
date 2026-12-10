@@ -11,7 +11,7 @@
 
 Dæmi:
 
-> Fyrirtækið **Tröllaferðir** ætlar að bjóða upp á hálendisferðir næsta sumar, til stendur að fara frá Húsafelli yfir Langjökul inn á Hveravelli og þaðan upp að Höfsjökli. Síðan er komið við í Kerlingafjöllum á bakaleiðinni og stoppað við Gullfoss og Geysir. Farið er á rútum. snjósleðum og jeppum. Þetta er lúksusferð sem er skipulögð af fagfólki með mikla reynslu af fjallaferðum. Búðu til auglýsingatexta sem hægt er að nota á vefsíðu. Komdu með tillögu að stuttum sketsum fyrir félagsmiðla eins og TikTok. Textinn á að vera á ensku. Heiti fyrirtækisins er þá **Troll Tours** 
+> Fyrirtækið **Encounter Gentle Giants** ætlar að bjóða upp á hálendisferðir næsta sumar, til stendur að fara frá Húsafelli yfir Langjökul inn á Hveravelli og þaðan upp að Höfsjökli. Síðan er komið við í Kerlingafjöllum á bakaleiðinni og stoppað við Gullfoss og Geysir. Farið er á rútum. snjósleðum og jeppum. Þetta er lúksusferð sem er skipulögð af fagfólki með mikla reynslu af fjallaferðum. Búðu til auglýsingatexta sem hægt er að nota á vefsíðu. Komdu með tillögu að stuttum sketsum fyrir félagsmiðla eins og TikTok. Textinn á að vera á ensku.
 
 Niðurstaða:
 
@@ -19,13 +19,13 @@ Niðurstaða:
 
 ### Cross Iceland in Troll Country
 
-Leave the ordinary behind and cross Iceland’s wild highlands in comfort and style. Troll Tours’ luxury summer journey travels from Húsafell across Langjökull to Hveravellir, before continuing beneath the glaciers to Höfsjökull.
+Leave the ordinary behind and cross Iceland’s wild highlands in comfort and style. Encounter Gentle Giants’ luxury summer journey travels from Húsafell across Langjökull to Hveravellir, before continuing beneath the glaciers to Höfsjökull.
 
 Experience the dramatic landscape from the best seat in the Icelandic wilderness, travelling in a carefully selected combination of coaches, snowmobiles and jeeps. Expert mountain guides lead the way, sharing knowledge of Icelandic nature, geology and folklore throughout the adventure.
 
 On the return journey, visit the striking Kerlingarfjöll mountains. Complete the tour with Iceland’s spectacular natural icons: Gullfoss and Geysir.
 
-**Troll Tours – Iceland’s Highlands, Guided by Experts.**
+**Encounter Gentle Giants – Iceland’s Highlands, Guided by Experts.**
 
 ---
 
@@ -35,7 +35,7 @@ On the return journey, visit the striking Kerlingarfjöll mountains. Complete th
 **Length:** 15 seconds  
 **Scene:** Views of Langjökull, Hveravellir and Höfsjökull.  
 **Text:** *Húsafell. Langjökull. Hveravellir. Höfsjökull.*  
-**Voice-over:** “See the Highlands of Iceland with Troll Tours.”
+**Voice-over:** “See the Highlands of Iceland with Encounter Gentle Giants.”
 
 ### 2. The Luxury Adventure
 **Length:** 20 seconds  
@@ -47,7 +47,7 @@ On the return journey, visit the striking Kerlingarfjöll mountains. Complete th
 **Length:** 15 seconds  
 **Scene:** Gullfoss, Geysir and the colourful mountains of Kerlingarfjöll.  
 **Text:** *Not just a trip. A journey across Iceland’s wild heart.*  
-**Voice-over:** “Join Troll Tours for a summer above the ordinary.”
+**Voice-over:** “Join Encounter Gentle Giants for a summer above the ordinary.”
 
 Þetta er aðeins ein skipun það er auðvelt að breyta og bæta textann allt eftir því hvað á að koma fram á vefnum.
 
