@@ -1,4 +1,6 @@
-# VEFÞ2VH05BU – verkefni
+# Vefhönnun
+
+## VEFÞ2VH05BU
 
 #### Verkefnaskipan
 
