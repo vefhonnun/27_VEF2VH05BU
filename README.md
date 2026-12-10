@@ -4,10 +4,6 @@
 
 Námskeiðinu er skipt í fjögur verkefni sem byggjast hvert á öðru. Fyrst er unnið að skipulagningu og forhönnun, síðan að tæknilegum grunnþáttum vefs, kvikun og að lokum hópverkefni þar sem vefur er fullgerður og birtur.
 
-#### Vinnuferli
-
-> Nemendur vinna að verkefnum sínum með [aðstoð gervigreindar](Verkefni-1/gervigreind.md). Kynntar eru viðurkenndar starfsaðferðir við notkun hennar í viðmótshönnun.
-
 1. [Verkefni](Verkefni-1/) Veljið eina af þremur kröfulýsingum og vinnið skipulag og forhönnun fyrir viðskiptavin.
 1. [Verkefni](Verkefni-2/) Almenn fagurfræðileg og tæknileg útfærsla: veframmi, töflur, form, stílsetningar og SVG.
 1. [Verkefni](Verkefni-3/) Almennar tæknilausnir og kvikun með CSS.
@@ -39,6 +35,12 @@ Námskeiðinu er skipt í fjögur verkefni sem byggjast hvert á öðru. Fyrst e
 | 7 | 4 | Hópverkefni | Verkáætlun | Forvinna | (sbr. verkefni 1.) |
 | 7 | 4 | Hópverkefni | Framleiðsla | Framleiðsla | Framleiðsla |
 | 9 |  4 | Frágangur | Vefur birtur á GitHub Pages | **Einstaklingsmat 10%** | **Kynning lokaverkefnis 30%** |
+
+---
+
+#### Vinnuferli
+
+> Nemendur vinna að verkefnum sínum með [aðstoð gervigreindar](Verkefni-1/gervigreind.md). Kynntar eru viðurkenndar starfsaðferðir við notkun hennar í viðmótshönnun.
 
 ---
 
