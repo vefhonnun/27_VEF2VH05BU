@@ -53,7 +53,7 @@ _Gangi þér vel_ 😊
 
 * [Hugmyndavinna](<Undirbúningur og skipulagning/hugmyndavinna/README.md>)
 * [Skipulagning og undirbúningur](<Undirbúningur og skipulagning/Skipulagning/README.md>)
-* [Viðmótshönnun og frumgerð](<Undirbúningur og skipulagning/Frumhönnun/README.md>)
+* [Viðmótshönnun og frumgerð](<Undirbúningur og skipulagning/Frumgerð/README.md>)
 * [Frágangur](../Verkefni-4/Frágangur/README.md)
 * [Uppsetning vefs á GitHub Pages](../Verkefni-4/uppsetning-github.io/README.md)
 

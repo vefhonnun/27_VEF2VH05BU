@@ -13,7 +13,7 @@
 
 1. [Hugmyndavinna](hugmyndavinna/README.md)
 1. [Skipulagning og undirbúningur](Skipulagning/README.md)
-1. [Viðmótshönnun (UI Design, _Prototype_)](Frumhönnun/README.md)
+1. [Viðmótshönnun (UI Design, _Prototype_)](Frumgerð/README.md)
 
 ---
 
