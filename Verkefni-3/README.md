@@ -1,78 +1,40 @@
-# Kvikun og tæknileg útfærsla
+# Kvikun (_animation_)
 
-Verkefnið fjallar almennt um tæknilegar lausnir og kvikun á vef. Notaðu vef eða frumgerð að eigin vali og veldu kvikun sem styður við efni og notkun vefsins. Gættu þess að hreyfing sé skýr, hófstillt og taki mið af aðgengi.
+Bættu eftirfarandi eiginleikum í vefinn þinn 
 
-### Hönnun og kvikun
+- ### Hönnun og kvikun
+  - Textatilkynning rennur yfir skjáinn frá hægri til vinstri. 
+  - Myndasýning (_slideshow_) 
+  - Viðbragsðshreyfing á hnapp (_Transform animation_)
+- ### Myndasýning (_Slideshow_)
+  - Það er hægt að búa til einfaldar myndasýningar með CSS stílum [sjá nánar hér](https://www.w3.org/Style/Examples/007/slideshow.en.html)
+- ### Viðbragðshreyfing
+  - Þegar ýtt er á hnapp (_button_) sérðu smá viðbragð við snertingunni
 
-Skoðaðu hugmyndavinnu, skipulag og frumgerð í [námsefni verkefnis 1](<../Verkefni-1/Undirbúningur og skipulagning/README.md>) ef þú þarft að rifja upp undirbúning vefs. Veldu svo tæknilegar lausnir sem henta því viðfangsefni sem þú ert að vinna með.
+---
 
-### Kvikun
+### Viðbragðshreyfing (_Transform animation_)
 
-Notaðu eftirfarandi CSS-eigindi eftir þörfum:
   * _„transition“_  
   * _„transform“_ 
   * _„animation“_
 
-#### Tilkynning
+- [Sjá nánar um transition og transform](Námsefni-3/transition-form.md)
+- [CSS transform með dæmum](Námsefni-3/transform.md)
+- [Safn, animista.net/](https://animista.net/)
+- ["Cubic Bezier" kúrfan](Námsefni-3/CSS-Cubic-Bezier.md)
 
-Bættu tilkynningu við vefsíðuna sem þú hefur unnið með í verkefni 2. Láttu hana renna yfir skjáinn frá hægri til vinstri.
+#### Kvikun (_Animation_)
 
 - [Sjá nánari umfjöllun um CSS-kvikun](Námsefni-3/README.md)
 - [Kvikun með @keyframes og dæmum](Námsefni-3/keyframes.md)
 - [Dæmi á W3Schools](https://www.w3schools.com/css/css3_animations.asp)
 
-### Myndasýning (_Slideshow_)
-
-Það er hægt að búa til einfaldar myndasýningar með CSS stílum [sjá nánar hér](https://www.w3.org/Style/Examples/007/slideshow.en.html)
-
-### Viðbragðshreyfing - Transform animation
-
-Settu viðbragðshreyfingu á hnapp í formið á forsíðunni
-
-- [Sjá nánar um transition og transform](Námsefni-3/transition-form.md)
-- [CSS transform með dæmum](Námsefni-3/transform.md)
-- [Safn, animista.net/](https://animista.net/) (nýtt)
-- [Safn, animate.style](https://animate.style/)
-
-> Hér er síðan nánari umfjöllun um hvernig ["Cubic Bezier" kúrfan virkar](Námsefni-3/CSS-Cubic-Bezier.md)
-
-### Spunatákn (_spinner_) 
-
-Þegar stór efnisskrá hleðst inn (_download_) af netþjóni þá getur verið gott að sýna notanda að samskipti eiga sér stað. Það er hægt að gera með SVG tákni sem hreyfist. 
-
-Búðu til þitt eigið SVG spunatákn (_Spinner_), þú getur notað CSS kvikun til að koma hreyfingu á SVG tákn eða sett kvikun inn í SVG skjalið.
-
-Tengdu stóra mynd við vefsíðu og bættu við kviktákni sem birtist á meðan myndin er að hlaðast inn í vafrann. 
-Yfirleitt er Wi-Fi tengingar góðar hér á höfuðborgarsvæðinu svo til að sjá spunatáknið verðum við að stilla vafrann á **"Slow 4G"** tengingu til að líkja eftir lélegu netsambandi. Farðu í ` Inspector > Network >` og veldu  [Slow 4G] úr [ _No trottling_ ] fellilistanum.
-
-![skýringarmynd](Námsefni-3/img/4g-trottling.jpg)
-
-- [Dæmi um spunatákn (_spinner_) sem birtist meðan mynd er að hlaðast í vafrann](Námsefni-3/ýmislegt/img-loader.html)
-- [Dæmi um hvernig hægt er að búa til spinner í SVG skjali](https://www.fffuel.co/svg-spinner/)
-
-#### Námsmat 5%
-
-- Textatilkynning rennur yfir skjáinn frá hægri til vinstri. 
-- Myndasýning (_slideshow_) 
-- Viðbragsðshreyfing á hnapp (_Transform animation_)
-
-
-#### Verkefnaskil
-
-Skilaðu vefsíðu og stílsíðum í **Verkefni 3** í Canvas sem **.zip** skrá. Láttu fylgja með skipulags- og forhönnunargögn sem þú hefur búið til eða uppfært fyrir vefinn.
-
-#### Einkunn verður birt í Canvas
-
-_Gangi þér vel_
-
 ---
 
-#### Lesefni
+#### Lesefni og annað ýtarefni
 
 * [Kvikun (_Bókin um vefforitun_)](https://bok.vefforritun.is/19.kvikun)
-
-#### Kvikun (_Animation_)
-
 * [W3Schools CSS Animation](https://www.w3schools.com/css/css3_animations.asp)
 * [CSS transitions](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions)
 * [Animation timing funtion](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function)
@@ -104,7 +66,7 @@ _Gangi þér vel_
 * [CSS Tricks - SVG kvikun](https://css-tricks.com/animating-svg-css/)
 * [SVG Icons](https://webdesign.tutsplus.com/tutorials/how-to-animate-festive-svg-icons-with-css--webdesign-17658)
 
-
+_Gangi þér vel_
 
 
 
