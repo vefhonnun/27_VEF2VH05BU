@@ -6,14 +6,14 @@
   - innihald vefs (texti og myndefni) er tilbúið
   - Leiðarkerfi og flæðirit klárt
   - Litaval og letur er í lagi
-  - Fyrirmynd er til staðar (_prototype_)
+  - Frumgerð er til staðar (_prototype_)
 
 
-> Ef undirbúningi er ábótavant þá eru töluverðar líkur á misskilningi og endurvinnslu. Vertakinn lendir í tímahraki og verkkaupi neitar að borga yfirvinnu.
+> Ef undirbúningi er ábótavant þá eru töluverðar líkur á misskilningi og endurvinnslu.<br> Vertakinn lendir í tímahraki og verkkaupi neitar að borga yfirvinnu.
 
 1. [Hugmyndavinna](hugmyndavinna/README.md)
 1. [Skipulagning og undirbúningur](Skipulagning/README.md)
-1. [Viðmótshönnun (UI Design, _Prototype_)](Frumgerð/README.md)
+1. [Frumgerð  (_Prototype_)](Frumgerð/README.md)
 
 ---
 

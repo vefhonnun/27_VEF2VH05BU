@@ -13,7 +13,8 @@ Skilgreinið markhóp og tilgang vefsins og kynnið viðfangsefnið á skýran o
 - Skilið verkáætlun og öðrum vinnugögnum í **Verkefni 4** í Canvas.
 - Skilið lokaafurð og tengli á birta vefinn í **Verkefni 4** í Canvas.
 - Vefurinn skal vera aðgengilegur á `https://<notandi>.github.io/<undirlén>/`.
-- [Leiðbeiningar um birtingu á GitHub Pages](uppsetning-github.io/README.md).
+- [Frágangur](Frágangur/README.md)
+- [Uppsetning vefs á GitHub Pages](uppsetning-github.io/README.md)
 
 ### Námsmat
 
