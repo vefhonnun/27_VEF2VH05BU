@@ -1,8 +1,10 @@
 # Hópverkefni
 
-Tveir eða þrír nemendur velja sjálfir viðfangsefni og vinna saman að vef um það. Viðfangsefnið getur til dæmis verið fyrirtæki, þjónusta, áhugamál, vara eða viðburður. Skipuleggið vinnuna með verkáætlun og nýtið forhönnun, efnisöflun og tæknilega þekkingu úr fyrri verkefnum.
+Tveir eða þrír nemendur velja sjálfir viðfangsefni og vinna saman að vef um það. Viðfangsefnið getur til dæmis verið fyrirtæki, þjónusta, áhugamál, vara eða viðburður. Skipuleggið vinnuna með verkáætlun og nýtið forhönnun, efnisöflun og tæknilega þekkingu úr fyrri verkefnum.Í
 
-[Sjá dæmi um mat á styrkleikum, verkaskiptingu og tímaáætlun fyrir þrjá nemendur](hopvinna-og-verkaaaetlun.md).
+> **Í fyrsta verkefni var farið yfir helstu þætti við [skiplagningu vefs](../Verkefni-1/Undirbúningur%20og%20skipulagning/README.md), notið sömu verkferla í lokaverkefninu**
+
+[Sjá dæmi um mat á styrkleikum, verkaskiptingu og tímaáætlun fyrir þrjá nemendur](samvinna-og-verkaaetlun.md).
 
 Skilgreinið markhóp og tilgang vefsins og kynnið viðfangsefnið á skýran og aðgengilegan hátt. Safnið saman texta og myndum sem þið hafið heimild til að nota, ákveðið lita- og leturval og ljúkið hönnun og virkni vefsins. Prófið síðurnar í mismunandi skjástærðum, gangið frá skrám og birtið vefinn á internetinu.
 

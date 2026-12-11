@@ -1,27 +1,27 @@
 # Frumgerð - _"Prototype"_
 
-Í frumgerð erum við að skoða útlit, flæði og notagildi (UX). Við höfum tengirammann (_Wireframe_) til hliðsjónar við að búa til frumgerð að lokaverkefni áfangans.
+- **UX (User Experience) – notendaupplifun:** Heildarupplifun notanda af vef eða vöru, til dæmis hvort auðvelt sé að rata og leysa verkefni.
 
-Útfærslan er í ykkar höndum, það má nota hvaða hugbúnað sem er t.d InkScape, Photoshop, InDesign ofl. 
+- **UI (User Interface) – notendaviðmót:** Það sem notandinn sér og notar, svo sem hnappar, valmyndir, litir og letur.
 
----
+> Í frumgerð erum við að skoða útlit notendaviðmóts, flæði og notagildi. Við höfum tengirammann (_Wireframe_) til hliðsjónar við að búa til frumgerð.
 
-#### Viðmótshönnun (UI Design, _Prototype_):
+#### Hönnun notendaviðmóts (_UI_):
 
 - Útlit og tilfinning: Hönnunin ætti að vera sjónrænt aðlaðandi og samræmast vörumerkinu þínu.
-- Notendaupplifun (UX): Tryggðu að notendur geti auðveldlega skilið og notað appið. Þetta felur í sér að huga að leiðsögn, hnöppum, og öðrum samskiptum.
+- Notendaupplifun (_UX_): Tryggðu að notendur geti auðveldlega skilið og notað appið. Þetta felur í sér að huga að leiðsögn, hnöppum, og öðrum samskiptum.
 
 #### Prófanir og endurgjöf:
 
-- Notendaprófanir: Láttu raunverulega notendur prófa prototýpuna og gefa endurgjöf.
+- Notendaprófanir: Láttu raunverulega notendur prófa frumgerðina og gefa endurgjöf.
 - Endurbætur: Notaðu endurgjöfina til að bæta hönnunina og leysa vandamál sem koma upp.
 
 #### Lokahönnun:
 
-Þegar þú ert ánægður með prototýpuna og hefur fengið jákvæða endurgjöf, geturðu farið í að hanna lokahönnunina með öllum smáatriðum.
+Þegar þú ert ánægður með frumgerðina og hefur fengið jákvæða endurgjöf, geturðu farið í að hanna lokahönnunina með öllum smáatriðum.
 Hönnunarferlið er oft ítrekað, þar sem þú gætir þurft að fara aftur og endurbæta ýmsa þætti eftir því sem þú færð meiri innsýn og endurgjöf.
 
-#### Frumhönnunartól (_Prototype tool_)
+#### Frumgerðartól (_Prototype tool_)
 
 * [Penpot](penpot/README.md)
 * [Adobe XD](https://www.adobe.com/products/xd.html)
