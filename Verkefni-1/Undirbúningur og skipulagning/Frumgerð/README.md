@@ -8,7 +8,7 @@
 
 #### Hönnun notendaviðmóts (_UI_):
 
-- Útlit og tilfinning: Hönnunin ætti að vera sjónrænt aðlaðandi og samræmast vörumerkinu þínu.
+- Útlit og tilfinning: Hönnunin ætti að vera sjónrænt aðlaðandi og [samræmast vörumerkinu þínu](branding.md).
 - Notendaupplifun (_UX_): Tryggðu að notendur geti auðveldlega skilið og notað appið. Þetta felur í sér að huga að leiðsögn, hnöppum, og öðrum samskiptum.
 
 #### Prófanir og endurgjöf:
