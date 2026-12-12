@@ -1,124 +1,125 @@
 # Veframmi og grunnþættir vefs
- 
-### Markmið:
-- Nemendur öðlast skilning á skipulagningu stílsíðukerfis og á hönnun grunnvefsíðu (_Boilerplate_). 
-- Hvernig hægt er að nota breytur í CSS stílsíðu.
-- Hanna form og töflur í HTML.
-- Nota flóknar stílsetningar og búa til SVG-lógó og tákn fyrir vef.
 
-Þegar komið er að því að hanna vef með skipulögðum hætti er gott að geta stuðst við grunnkerfi þar sem búið er að hanna alla grunnþætti sem nota þarf í vef. Þar má nefna grindakerfi, sveigjanlega hönnun, litaval og leturnotkun.
+Í þessu verkefni byrjar þú að útfæra vefinn sem þú skipulagðir í
+[verkefni 1](../Verkefni-1/README.md). Þú notar Pico CSS sem grunn að
+hönnuninni og aðlagar útlit og innihald að þínu viðfangsefni.
 
-Verkefnið fjallar almennt um fagurfræðilegar og tæknilegar lausnir í vefhönnun. Notaðu þær lausnir sem henta viðfangsefninu þínu og skipulagi úr verkefni 1. Fyrir veframma er notað **Pico**, sem hægt er að aðlaga án sérsniðinna klasa.
+## Markmið
 
-- [Pico stílsíðusafn (_CSS Framework_)](https://picocss.com/docs)
+- Útfæra vef út frá markmiði, markhópi og forhönnun.
+- Nota merkingarbært HTML og Pico CSS til að byggja upp grunnvef.
+- Aðlaga liti og letur með eigin CSS og CSS-breytum.
+- Hanna sveigjanlegt útlit, töflu og form.
+- Búa til SVG-lógó og nýta CSS-stílsetningar sem henta verkefninu.
 
-## Veframmi með Pico
+## Verkefnalýsing
 
-Búum til vefsíðu og tengjum Pico safnið við síðuna. Við sækjum allan [_Pico_ pakkann](https://github.com/picocss/pico/archive/refs/heads/main.zip) af vefnum þeirra. Setjum innihaldið á okkar þróunarsvæði  og skoðum hvað hægt er að gera með stílsafninu. 
+Byggðu á þeirri kröfulýsingu sem þú valdir í verkefni 1: tónleikum,
+tölvuleikjakynningu eða jeppaferð á jökul. Notaðu eigin hugmyndir og
+undirbúningsgögn í stað þess að afrita tilbúið útlit.
 
-1. Veljum sér litaþema  
-   - [Litaval](https://picocss.com/docs/colors)
-   - ` <link rel="stylesheet" href="css/pico.<litaval>.css"> `
-1. Pico velur ljóst eða dökkt litaþema eftir því hvernig notandi stillir vafrann sinn
-   - [Ljóst eða dökkt litaþema](https://picocss.com/docs/color-schemes)
+1. Skoðaðu aftur markmið og markhóp, efnisyfirlit, skipurit, tengiramma,
+   stílbragð og frumgerð úr verkefni 1.
+2. Útfærðu grunnvefinn og helstu síður eða efnisþætti samkvæmt skipuriti og
+   frumgerð. Notandi á að finna þær upplýsingar og næstu skref sem koma fram
+   í kröfulýsingunni.
+3. Notaðu texta og myndir sem tengjast viðfangsefninu og sem þú hefur heimild
+   til að nota. Skráðu heimildir fyrir efni sem þú sækir.
+4. Prófaðu vefinn í mismunandi skjástærðum. Ef þú breytir frá forhönnuninni,
+   til dæmis vegna prófana, skráðu stuttlega hvað breyttist og hvers vegna.
 
-![dæmi](images/laptops.jpg)
+Vefurinn verður unninn áfram í næstu verkefnum. Áherslan hér er á að koma
+efni, skipulagi og grunnútliti í gott horf.
 
-### Letur
+## Pico CSS sem grunnur
 
-- [Leturstillingar](https://picocss.com/docs/typography)
-- [Tenglar](https://picocss.com/docs/link)
-- [Hnappar](https://picocss.com/docs/button)
+Pico stílar marga HTML-þætti sjálfkrafa. Þú getur því byrjað á merkingarbæru
+HTML og aðlagað síðan útlitið að stílbragðinu þínu. Skoðaðu
+[Pico CSS](https://picocss.com/docs) og
+[dæmi og námsefni um Pico](Pico-namsefni/README.md).
 
-### Grid dálkakerfi (_layout_)
+Sæktu [Pico-pakkann](https://github.com/picocss/pico/archive/refs/heads/main.zip)
+og afritaðu stílsíðuna `css/pico.min.css` úr honum í `css`-möppuna í þínu
+verkefni. Búðu einnig til `css/custom.css` fyrir þína eigin stíla. Tengdu
+þær í þessari röð í `<head>` á hverri HTML-síðu:
 
-Pico kemur með einfalt dálkakerfi og viðmiðunarkerfi (_@media breakpoints_). Notum eftirfarandi clasa til að búa til dálkaskipulagið.
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/pico.min.css">
+<link rel="stylesheet" href="css/custom.css">
+```
 
-- [Container](https://picocss.com/docs/container)
-- [Grid](https://picocss.com/docs/grid)
+Þetta dæmi gerir ráð fyrir að HTML-síðan sé í rót verkefnisins. Aðlagaðu
+slóðirnar ef þú notar aðra möppuskipan. Með því að tengja `custom.css` á
+eftir Pico geturðu yfirskrifað grunnstílana án þess að breyta safninu sjálfu.
+Þú getur líka valið eitt af litaþemum Pico í stað `pico.min.css`; athugaðu
+þá skráarheitið í pakkanum. Pico styður ljósan og dökkan ham samkvæmt
+stillingum notandans, svo prófaðu eigið litaval í báðum.
 
-### Efnisyfirlit
+### Skipulag og útlit
 
-- [Efnisyfirlit (Nav)](https://picocss.com/docs/nav)
+- Notaðu viðeigandi HTML-þætti, til dæmis `<header>`, `<nav>`, `<main>`,
+  `<section>` og `<footer>`. Tenglar eiga að leiða á viðeigandi síður eða
+  efnisþætti.
+- Notaðu [container](https://picocss.com/docs/container) og
+  [grid](https://picocss.com/docs/grid) eftir því sem hentar frumgerðinni.
+  Vefurinn á að vera læsilegur og nothæfur bæði í síma og á stærri skjám.
+- Veldu liti og letur út frá stílbragðinu þínu. Notaðu eigið CSS og að
+  minnsta kosti eina [CSS-breytu](https://picocss.com/docs/css-variables)
+  til að aðlaga útlitið.
+- Settu forsíðumynd sem hæfir viðfangsefninu í þrjár stærðir: small, medium og
+  large. Notaðu `<picture>` eða `srcset` svo vafrinn geti valið viðeigandi
+  mynd; hver mynd þarf að hafa lýsandi `alt`-texta.
+- Búðu til einfalt SVG-lógó fyrir vefinn og veldu tákn sem henta. Notaðu
+  [flóknari CSS-stílsetningar](<Flókin stílbrögð/Complex-styles.md>) þar sem
+  þær styðja hönnunina. Sjá einnig [SVG og táknletur](SVG.md).
 
-### Sérstillingar
+### Tafla
 
-1. Náðu í aðra leturgerð af fonts.google.com og notaðu hana í stað leturgerðarinnar sem Pico notar sjálfgefið.
+Búðu til töflu með gögnum sem eiga við vefinn, til dæmis tónleikadagskrá,
+upplýsingum um leikjapalla eða samanburði á ferðum. Notaðu viðeigandi
+töfluhausa og gættu þess að taflan sé læsileg í litlum skjám, til dæmis með
+[láréttri skrunun](https://picocss.com/docs/overflow-auto).
+Töflur eru ætlaðar fyrir gögn í röðum og dálkum, ekki almennt síðuskipulag.
+Sjá [Pico: Table](https://picocss.com/docs/table).
 
-- [CSS variables](https://picocss.com/docs/css-variables)
+### Form
 
-#### Mynd á forsíðu
+Settu inn form sem passar við viðfangsefnið, til dæmis fyrirspurn, skráningu
+á áhuga eða bókunarbeiðni. Notaðu sýnilega merkingu (`label`) fyrir reiti og
+þessar tegundir þar sem þær eiga við: texta, tölvupóst, valhnappa, gátreiti,
+vallista og textasvæði. Merktu nauðsynlega reiti með `required` og notaðu
+viðeigandi tegundir, svo sem `type="email"`, til að vafrinn geti sannreynt
+innslátt.
 
-- Veldu mynd úr myndasafni (_frjálst val_) og hafðu hana í þremur mismunandi stærðum. Í fyrri vefáfanga hefur verið fjallað um myndvinnslu með Photopea.
-- Settu forsíðumyndina í vefsíðuna í ` picture ` tagið og hafðu myndina í þremur stærðum
-  - **Large**
-  - **Medium**
-  - **Small**
+Pico stílar formið en tekur ekki sjálft við eða geymir gögn. Ekki er krafist
+virkrar sendingar í þessu verkefni; gerðu notanda skýrt að formið sé
+til sýnis ef engin móttaka er til staðar. Sjá
+[Pico: Forms](https://picocss.com/docs/forms) og
+[sannprófun formgagna](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation).
 
-Athugið að PICO er ekki með nein sérsnið fyrir myndvinnslu eða aðrar sérþarfir. 
+## Námsmat: 5%
 
-- Til að nota sérniðna CSS stíla þá búum við til auka stílsíðu **_custom.css_** sem við tengjum við Html síðuna ásamt Pico safninu. 
-- Pico stílsíðan á að vera á undan _"custom.css"_ í HTML/Head
-  - ` <link rel="stylesheet" href="css/pico.<litaval>.css"> `
-  - ` <link rel="stylesheet" href="css/custom.css"> `
+Við mat er tekið mið af því hvernig lausnin nýtir undirbúning verkefnis 1 og
+uppfyllir eftirfarandi:
 
-#### Tafla  &lt;Table> 
+- **Skipulag:** Skýr leiðsögn, viðeigandi HTML, dálkaskipulag og sveigjanleg
+  hönnun.
+- **Útlit:** Pico CSS aðlagað að viðfangsefni, lita- og leturval, eigin
+  stílar og CSS-breyta, SVG-lógó og forsíðumynd í þremur stærðum.
+- **Tafla:** Viðeigandi gögn, skýrir hausar og læsileiki í mismunandi
+  skjástærðum.
+- **Form:** Reitir og merkingar sem henta tilgangi þess, ásamt viðeigandi
+  sannprófun.
+- **Frágangur:** Efni og heimildir, virkir tenglar og skrár sem þarf til að
+  opna og prófa vefinn.
 
-Búðu til töflu í vefsíðunni, innhald töflunnar getur verið dagskrá af einhverju tagi.  
-Skipulag html  töflu er með ósveigjanlegu sniði nema farið sé í sérniðnar lausnir. Í Pico er hægt að nota [Overflow auto](https://picocss.com/docs/overflow-auto) til að taflan riðli ekki skipulagi vefsíðunnar í litlum skjáum.
+### Verkefnaskil
 
-- [Pico CSS Tafla](https://picocss.com/docs/table)
-
-![töflumynd](images/laptops2.jpg)
-
-Í farsímaskjáum á taflan að aðlagast skjástærð. [Dæmi um sveigjanlega töflu með CSS](Pico-namsefni/tablemix.css)
-
-![töflumynd 2](images/smallTable.JPG)
-
-> Tabular Data &lt;td> er eina tagið sem er hannað til að sækja gögn af miðlara í hvert sinn sem vefsíða er opnuð, jafnvel þegar flett er á milli síðna. Það er mjög gagnlegt þegar um er að ræða upplýsingar sem þurfa að uppfærast daglega eða oftar.
-
-> Töflur henta illa í útlithönnun ss til að birta texta og myndir sem breytast ekki. Vafrinn getur geymt slíkar upplýsingar í vinnsluminni sínu og þarf ekki að sækja þessi gögn í sífellu. "Table" tagið er erfitt að eiga við þegar kemur að sveigjanleika vefsíðu og best að nota það ekki nema þegar um gagnvirkar færslur er að ræða.  
-
-## Skráningarform 
-
-Setjið skráningarform inn á vefinn ykkar, hafið samræmi í útliti formsins og töflunnar og í rökréttu samhengi við heildarútlit vefsins (_sjá mynd_).  Formið á að vera sýnilegt í öllum helstu skjástærðum. 
-
-* input 
-  - text
-  - email
-  - radio 
-  - checkbox 
-  - option select 
-  - textarea
- 
-- [Sjá nánar á Pico CSS Form](https://picocss.com/docs/forms)
-
-## Flóknar stílsetningar og SVG
-
-Notaðu flóknar CSS-stílsetningar þar sem þær hjálpa til við útlit og virkni vefsins. Búðu einnig til einfalt SVG-lógó og veldu tákn sem henta efnisyfirliti og tenglum. Sjá [leiðbeiningar um SVG og táknletur](SVG.md) og [flóknar stílsetningar](<Flókin stílbrögð/Complex-styles.md>).
-  
-#### Réttritun (_validation_)
-Þegar smellt er á hnappinn (_input type:submit_) í skráningarforminu þá athugar (_validate_) vafrinn hvort texti sé rétt skráður í innsláttarreiti (_input_). Ef textinn uppfyllir ekki þau skilyrði sem eiga við þá á ekki að vera hægt að senda upplýsingar frá vefsíðunni (en ef allt er í lagi þá sendum við innsláttinn út í bláinn). 
-
-` <input type=“x“ name=“x“ value=“X“ required placeholder=“fyllið út þennan reit“> `
-
----
-
-### Námsmat: 5%
-
-* Skipulag – Layout	
-  * Dálkaskipulag - Grid 
-  *	Svegjanleg hönnun
-* Útlithönnun 
-    - Litasamsetning
-    - Leturval - leturnotkun
-    - Forsíðumynd í 3 mismunandi stærðum L, M, S.
-* Tafla	
-  * Taflan aðlagast skjástærð
-* Form	
-  * innsláttarreitir eru skilyrtir (_required_)	
-
-Vefsíðu og stílsíðu er skilað í **.zip** skrá. 
+Skilaðu vefnum í **.zip** skrá í **Verkefni 2** í Canvas. Láttu HTML-síður,
+Pico-stílsíðu, eigin stílsíðu, myndir, SVG-lógó og önnur nauðsynleg gögn fylgja.
+Láttu fylgja heimildaskrá og stutta lýsingu á breytingum frá forhönnun, ef
+einhverjar eru. Prófaðu að opna vefinn úr afþjöppuðu möppunni.
 
 #### Einkunn verður birt í Canvas
 
@@ -128,47 +129,14 @@ _Gangi þér vel_
 
 ### Bjargir
 
-* [Pico _CSS mini framework_](https://picocss.com/docs)
-* [Github Pico css](https://github.com/picocss/pico)
-* [Pico Sandbox](https://codesandbox.io/embed/4mrnhq?view=Editor+%2B+Preview)
-
-#### CSS breytur (_CSS Variables_)
-
-* [CSS breytur W3Schools](https://www.w3schools.com/css/css3_variables.asp)
-* [Moz:lla, CSS eigindi - CSS Custom Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
-* [Breytilegt litaþema](https://dev.to/fabiogiolito/create-a-color-theme-with-these-upcoming-css-features-4o83)
-* [Create better themes with css variables](https://blog.logrocket.com/create-better-themes-with-css-variables/)
-
-#### Töflur 	
-
-* [Skipulagning gagna](http://learn.shayhowe.com/html-css/organizing-data-with-tables/)
-* [Scope eigindið](https://www.w3schools.com/tags/att_scope.asp)
-* [RWD tafla, Smitty](http://allthingssmitty.com/2016/10/03/responsive-table-layout/)
-* [RWD tafla, CSS-tricks](https://css-tricks.com/responsive-data-tables/)
-
-#### Form
-
-*   [Building Forms](http://learn.shayhowe.com/html-css/building-forms/)
-*   [Form moz:lla](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form)
-
-#### Form validation
-
-* [HTML &lt;input> pattern Attribute](https://www.w3schools.com/tags/att_input_pattern.asp)
-* [W3Schools Form attributes](http://www.w3schools.com/html/html_form_attributes.asp)
-* [Form Data Validation](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Forms/Data_form_validation)
-* [input date, time fix](https://stackoverflow.com/questions/14946091/are-there-any-style-options-for-the-html5-date-picker?newreg=23b233a466f14c6e851d6e948e96d7ee)
-
-#### Upprifjun
-
-* [Dálkaskipulag 4. verkefni VEFÞ1VG](https://github.com/vefgrunnur/VEF1VG05AU/tree/main/Verkefni-4/Namsefni-4)
-* [Myndvinnsla, 6. verkefni VEFÞ1VG](https://github.com/vefgrunnur/VEF1VG05AU/tree/main/Verkefni-6)
-
-#### Annað efni
-
-* [11 New CSS Features Every Browser Supports in 2025](https://www.youtube.com/watch?v=55uUK-iJeNM)
-
-#### Video, verkefni áfangans útskýrð í máli og myndum
-
-* [Myndbönd um VEFÞ2VH05BU](https://vefhonnun.github.io/video/)
-
-
+- [Pico CSS](https://picocss.com/docs) og [Pico-dæmi](Pico-namsefni/README.md)
+- [Litir](https://picocss.com/docs/colors) og
+  [ljós og dökk litaþemu](https://picocss.com/docs/color-schemes)
+- [Letur](https://picocss.com/docs/typography),
+  [tenglar](https://picocss.com/docs/link) og
+  [hnappar](https://picocss.com/docs/button)
+- [CSS-breytur – MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
+- [Sveigjanlegar myndir – MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images)
+- [HTML-töflur – MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_table_basics)
+- [Form – MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms)
+- [Myndbönd um VEFÞ2VH05BU](https://vefhonnun.github.io/video/)
