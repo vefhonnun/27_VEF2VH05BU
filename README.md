@@ -31,7 +31,7 @@ Námskeiðinu er skipt í fjögur verkefni sem byggjast hvert á öðru. Fyrst e
 | 5 | 3 | SVG-vigurteikningar | Inkscape | Lógó og táknletur | Verkefnavinna |
 | 6 | 3 |Kvikun | Transform og transition | @keyframe animation | **Próf 3. 20%** |
 | 7 | 4 | Hópverkefni | Verkáætlun | Forvinna | **Verkáætlun 10%**  |
-| 8 | 4 | Hópverkefni | Framleiðsla | Framleiðsla | **Lokaskýrsla / sjálfsmat 10%** |
+| 8 | 4 | Hópverkefni | Framleiðsla | Framleiðsla | **Lokaskýrsla <br>Sjálfsmat 10%** |
 | 9 | 4 | Frágangur | Vefur birtur á GitHub Pages | **Lokaverkefni 30%** |
 
 ---
