@@ -29,10 +29,10 @@ Námskeiðinu er skipt í fjögur verkefni sem byggjast hvert á öðru. Fyrst e
 | 3 | 2 | Veframmi | Töflur og sveigjanleg hönnun | Form | Formprófun |
 | 4 | 2 | CSS-breytur | Flóknar stílsetningar | Fellilisti | **Próf 2. 20%** |
 | 5 | 3 | SVG-vigurteikningar | Inkscape | Lógó og táknletur | Verkefnavinna |
-| 6 |  3 |Kvikun | Transform og transition | @keyframe animation | **Próf 3. 20%** |
-| 7 | 4 | Hópverkefni | Verkáætlun | Forvinna | (sbr. verkefni 1.) |
-| 8 | 4 | Hópverkefni | Framleiðsla | Framleiðsla | Framleiðsla |
-| 9 |  4 | Frágangur | Vefur birtur á GitHub Pages | **Einstaklingsmat 10%** | **Kynning lokaverkefnis 30%** |
+| 6 | 3 |Kvikun | Transform og transition | @keyframe animation | **Próf 3. 20%** |
+| 7 | 4 | Hópverkefni | Verkáætlun | Forvinna | **Verkáætlun 10%**  |
+| 8 | 4 | Hópverkefni | Framleiðsla | Framleiðsla | **Lokaskýrsla / sjálfsmat 10%** |
+| 9 | 4 | Frágangur | Vefur birtur á GitHub Pages | **Lokaverkefni 30%** |
 
 ---
 
