@@ -10,7 +10,7 @@ hönnuninni og aðlagar útlit og innihald að þínu viðfangsefni.
 - Nota merkingarbært HTML og Pico CSS til að byggja upp grunnvef.
 - Aðlaga liti og letur með eigin CSS og CSS-breytum.
 - Hanna sveigjanlegt útlit, töflu og form.
-- Búa til SVG-lógó og nýta CSS-stílsetningar sem henta verkefninu.
+- Búa til SVG-lógó 
 
 ## Verkefnalýsing
 
