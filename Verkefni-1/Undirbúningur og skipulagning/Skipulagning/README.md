@@ -57,4 +57,8 @@ Skipulag vefsíðu fyrir eina vöru eða þjónustu krefst markvissrar uppbyggin
 * [Undirbúningur í 7 þáttum](https://webflow.com/blog/the-web-design-process-in-7-simple-steps)
 * [Leiðarkerfi (Wireframe)](https://www.freecodecamp.org/news/what-is-a-wireframe-ux-design-tutorial-website/)
 
+---
+
+#### [Hönnun frumgerðar - _Desining a prototype_](../Frumgerð/README.md)
+
 
