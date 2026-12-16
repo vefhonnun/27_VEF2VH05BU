@@ -1,0 +1,360 @@
+/* =========================================
+   1. DESIGN TOKENS & HYBRID DARK MODE
+   ========================================= */
+:root {
+  color-scheme: light dark;
+
+  /* Single-line Light / Dark Color Pairs */
+  --bg: light-dark(#ffffff, #0f172a);
+  --surface: light-dark(#f8fafc, #1e293b);
+  --text: light-dark(#0f172a, #f8fafc);
+  --text-muted: light-dark(#64748b, #94a3b8);
+  --accent: light-dark(#2563eb, #3b82f6);
+  --accent-hover: light-dark(#1d4ed8, #60a5fa);
+  --danger: light-dark(#dc2626, #f87171);
+  --border: light-dark(#e2e8f0, #334155);
+
+  /* Fluid Typography */
+  --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  --text-lg: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --text-xl: clamp(1.875rem, 1.5rem + 1.8vw, 3rem);
+
+  /* Spacing & Radii */
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 2rem;
+  --space-xl: 4rem;
+  --radius: 0.5rem;
+  --container-max: 72rem;
+}
+
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+/* =========================================
+   2. MODERN RESET & BASE DEFAULTS
+   ========================================= */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: var(--text-base);
+  line-height: 1.6;
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.2s ease, color 0.2s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+img, picture, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 { font-size: var(--text-xl); }
+h2 { font-size: var(--text-lg); }
+
+p {
+  text-wrap: pretty;
+  max-width: 65ch;
+}
+
+/* =========================================
+   3. INTRINSIC LAYOUT UTILITIES
+   ========================================= */
+.container {
+  width: min(100% - 2rem, var(--container-max));
+  margin-inline: auto;
+}
+
+.stack > * + * {
+  margin-top: var(--space-md);
+}
+
+.cluster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  align-items: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: var(--space-lg);
+}
+
+/* =========================================
+   4. NAVBAR & MOBILE POPOVER MENU
+   ========================================= */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: color-mix(in srgb, var(--bg) 85%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  padding-block: var(--space-md);
+
+  & .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+  }
+
+  & .brand {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  & .nav-links {
+    display: flex;
+    align-items: center;
+    gap: var(--space-lg);
+    list-style: none;
+    padding: 0;
+
+    & a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.15s ease;
+
+      &:hover, &[aria-current="page"] {
+        color: var(--text);
+      }
+    }
+  }
+
+  & .menu-btn {
+    display: none;
+  }
+}
+
+/* Mobile Drawer via Native Popover API */
+.mobile-drawer {
+  inset: 0 0 0 auto;
+  width: min(80vw, 20rem);
+  height: 100dvh;
+  margin: 0;
+  padding: var(--space-lg);
+  border: none;
+  border-left: 1px solid var(--border);
+  background-color: var(--bg);
+  color: var(--text);
+
+  &::backdrop {
+    background-color: rgb(0 0 0 / 0.5);
+    backdrop-filter: blur(2px);
+  }
+
+  & ul {
+    list-style: none;
+    padding: 0;
+    margin-top: var(--space-lg);
+    display: grid;
+    gap: var(--space-md);
+
+    & a {
+      display: block;
+      padding-block: 0.35rem;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.15rem;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar .nav-links { display: none; }
+  .navbar .menu-btn { display: inline-flex; }
+}
+
+/* =========================================
+   5. NATIVE MODAL DIALOG (<dialog>)
+   ========================================= */
+dialog.modal {
+  margin: auto;
+  width: min(100% - 2rem, 32rem);
+  padding: var(--space-lg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--bg);
+  color: var(--text);
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.25);
+
+  /* Smooth entry animation */
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.2s ease, transform 0.2s ease, display 0.2s allow-discrete, overlay 0.2s allow-discrete;
+
+  @starting-style {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  &::backdrop {
+    background-color: rgb(0 0 0 / 0.55);
+    backdrop-filter: blur(3px);
+  }
+
+  & .modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--space-md);
+  }
+
+  & .modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--space-sm);
+    margin-top: var(--space-lg);
+  }
+}
+
+/* =========================================
+   6. RESPONSIVE DATA TABLES
+   ========================================= */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--surface);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+
+  & th, & td {
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  & th {
+    font-weight: 600;
+    color: var(--text-muted);
+    background-color: color-mix(in srgb, var(--bg) 50%, var(--surface));
+    white-space: nowrap;
+  }
+
+  & tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  & tbody tr:hover {
+    background-color: color-mix(in srgb, var(--accent) 6%, transparent);
+  }
+}
+
+/* =========================================
+   7. FORMS (WITH :has() VALIDATION)
+   ========================================= */
+.form-stack {
+  display: grid;
+  gap: var(--space-md);
+  max-width: 32rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.35rem;
+
+  & label {
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+
+  & input, & textarea, & select {
+    width: 100%;
+    padding: 0.65rem 0.85rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background-color: var(--surface);
+    color: var(--text);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+    &:focus-visible {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent);
+    }
+  }
+
+  &:has(:user-invalid) {
+    & label { color: var(--danger); }
+    & input, & textarea, & select { border-color: var(--danger); }
+  }
+}
+
+/* =========================================
+   8. BUTTONS & CARDS
+   ========================================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  background-color: var(--accent);
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+
+  &:hover {
+    background-color: var(--accent-hover);
+  }
+
+  &.btn-outline {
+    background-color: transparent;
+    border-color: var(--border);
+    color: var(--text);
+
+    &:hover {
+      background-color: var(--surface);
+    }
+  }
+}
+
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-lg);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+
+  & h3 { margin-bottom: var(--space-sm); }
+  & p { color: var(--text-muted); }
+
+  &:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+  }
+}
