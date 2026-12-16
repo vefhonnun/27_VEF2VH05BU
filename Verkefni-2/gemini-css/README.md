@@ -4,9 +4,8 @@ Hér eru skýringar á helstu nýjungunum í nútíma CSS sem við notuðum í s
 
 1. **light-dark()** og **color-scheme** (Sjálfvirkt og handvirkt Dark Mode)
 Áður fyrr þurfti að tvírita allar litabreytur inni í @media (prefers-color-scheme: dark) blokk.
-
-• Ný virkni: Með því að setja color-scheme: light dark; á :root skilur vafrinn að síðan styður bæði ljóst og dökkt þema. Þá getum við skilgreint báða litina í einni línu með light-dark(ljós-litur, dökkur-litur).
-• Kostur: Helmingi minni kóði og innbyggðir hlutir vafrans (eins og skrunstikur og dagsetningarval) breytast sjálfkrafa líka.
+   • Ný virkni: Með því að setja color-scheme: light dark; á :root skilur vafrinn að síðan styður bæði ljóst og dökkt þema. Þá getum við skilgreint báða litina í einni línu með light-dark(ljós-litur, dökkur-litur).
+   • Kostur: Helmingi minni kóði og innbyggðir hlutir vafrans (eins og skrunstikur og dagsetningarval) breytast sjálfkrafa líka.
 
 2. Native CSS Nesting (&)
 
