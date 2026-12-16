@@ -21,9 +21,9 @@ Setjið saman ykkar eigið táknletur (icon fonts). Það er hægt að gera þa�
 
 _Veljið tákn sem passa við ykkar efnisyfirlit_
 
-<!-- mynd hér í vinnslu -->
-- [Námsefni um SVG og táknletur](../SVG.md)
+- [Námsefni um SVG og táknletur](SVG.md)
 
+<!--
 ### Námsmat 5%:  
 
 - SVG tákn - lógó teiknað í vektor teikniforriti (_inkScape_)
@@ -38,6 +38,7 @@ _Veljið tákn sem passa við ykkar efnisyfirlit_
 #### Einkunn verður birt í Canvas
 
 _Gangi þér vel_
+-->
 
 ---
 
