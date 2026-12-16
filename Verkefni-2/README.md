@@ -4,7 +4,7 @@
 [verkefni 1](../Verkefni-1/README.md). Þú getur byggt hönnunina á Pico CSS
 eða sett saman eigið stílsíðusafn með nútímalegu CSS.
 
-> Áherslan er á að skilja, prófa og aðlaga lausnirnar sjálfur frekar en að afrita tilbúið safn.
+#### Áherslan er á að skilja, prófa og aðlaga lausnirnar sjálfur frekar en að afrita tilbúið safn.
 
 ## Markmið
 
