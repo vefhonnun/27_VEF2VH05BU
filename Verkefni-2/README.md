@@ -47,10 +47,7 @@ undirbúningsgögn í stað þess að afrita tilbúið útlit.
   efnisþætti.
 
 - Veldu liti og letur út frá stílbragðinu þínu. Búðu til eigið safn með
-  [CSS-breytum](https://picocss.com/docs/css-variables) fyrir lit, bil,
-  letur og radíus. Endurnýtanlegar reglur, t.d. `.container`, `.cluster`,
-  `.grid` eða `.card`, eiga að vera á einni stað og nota þær reglulegar
-  breytur.
+  Stílbreytum (_variable styles_) fyrir lit, bil, letur og radíus. Endurnýtanlegar reglur, t.d. `.container`, `.cluster`,  `.grid` eða `.card`, eiga að vera á einni stað og nota þær reglulegar breytur.
 - Notaðu að minnsta kosti **þrjár nútímalegar CSS lausnir** úr
   [Nýjungum í CSS](Nýungar_CSS/README.md), til dæmis `clamp()`,
   hreiðraðar reglur (`&`), `:has()`, `color-mix()`, `light-dark()`,
@@ -247,6 +244,7 @@ _Gangi þér vel_
 - [SVG og táknletur](SVG/README.md)
 - [Pico CSS](https://picocss.com/docs) 
   -  [Pico-dæmi](Pico-namsefni/README.md)
+  -  [Pico CSS-breytur](https://picocss.com/docs/css-variables) 
   -  [Pico litir](https://picocss.com/docs/colors)
   -  [Pico litaþema](https://picocss.com/docs/color-schemes)
   -  [Pico letursnið](https://picocss.com/docs/typography),
