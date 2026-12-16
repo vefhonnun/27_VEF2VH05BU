@@ -131,7 +131,7 @@ Umhverfin `+` og `-` þurfa alltaf að vera með bilum sitt hvoru megin við tá
 }
 ```
 
-### Dæmi um sveigjanlega skipulag
+### Dæmi um sveigjanlegt skipulag
 
 Þú getur auðveldlega deilt grid í þrjá jafna dálka, að teknu tilliti til bila:
 
@@ -144,7 +144,7 @@ Umhverfin `+` og `-` þurfa alltaf að vera með bilum sitt hvoru megin við tá
 }
 ```
 
-### Litlar breytileikar
+### Sveiganleiki í leturstærðum
 
 `calc()` er sérstaklega gagnlegt með `clamp()`:
 
@@ -158,9 +158,14 @@ Athugaðu að morg CSS-eigendi, eins og `width`, `margin`, `padding`, `height`, 
 
 ---
 
-## Hvernig notum við OKLCH-litir í CSS?
+### OKLCH-litir í CSS
 
 OKLCH er CSS litakerfi sem er byggt á skynjun mannsins á litum. Samkvæmt OKLab kerfinu segir **L** hvað liturinn er bjartur, **C** ákvarðar litstyrk hans og **H** ákvarðar litbrigði með gráðum á litahring.
+
+* **OK Lab litakerfið**
+* **L — Lightness (birtustig):** Gildi frá `0%` (svart) til `100%` (hvítur).
+* **C — Chroma (litstyrkur):** Gildi frá `0` (grátt) og upp eftir. Hærra gildi gefur litríkari lit.
+* **H — Hue (litbrigði):** Gráður á litahringnum, til dæmis rautt ~`25deg`, gult ~`90deg`, grænt ~`145deg`, blátt ~`250deg` og fjólublátt ~`300deg`.
 
 ```css
 :root {
@@ -169,10 +174,6 @@ OKLCH er CSS litakerfi sem er byggt á skynjun mannsins á litum. Samkvæmt OKLa
   --color-primary-dark: oklch(35% 0.15 250);
 }
 ```
-
-* **L — Lightness (birtustig):** Gildi frá `0%` (svart) til `100%` (hvítur).
-* **C — Chroma (litstyrkur):** Gildi frá `0` (grátt) og upp eftir. Hærra gildi gefur litríkari lit.
-* **H — Hue (litbrigði):** Gráður á litahringnum, til dæmis rautt ~`25deg`, gult ~`90deg`, grænt ~`145deg`, blátt ~`250deg` og fjólublátt ~`300deg`.
 
 ### Hagnýtt dæmi
 
@@ -200,10 +201,9 @@ Mögulegt er að bæta alfa-gildi við, til dæmis `0.6` fyrir 60% gegnsæi:
 
 ### Kostir OKLCH
 
-* Litir með sama birtustig virðast jafnbjartir.
-* Auðveldara er að búa til einsleitar litasamsíður með því að breyta aðeins birtustigi.
+* Auðveldara er að búa til litaþema með því að breyta aðeins birtustigi.
 * Litrófið styður stærra snið (P3) á skjám sem styðja það.
-* Kóði er læsilegri en margir blandaðir `hsl()` eða `rgb()` litir.
+* Kóði er læsilegri en blanda af `hsl()` eða `rgb()` litum.
 
 OKLCH er stutt í flestum nútímavöfrum. Ef vefur þarf að virka í gömlum vöfrum er hægt að setja fallback-lit á undan:
 
