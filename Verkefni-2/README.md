@@ -40,39 +40,14 @@ efni, skipulagi og grunnútliti í gott horf.
 
 ## Stílsíðusafn fyrir verkefnið
 
-Þú hefur tvo möguleika á grunn. Annars vegar geturðu valið Pico CSS sem
-grunn, eða búið til eigið stílsíðusafn með hreinu CSS.
+Þú getur búið til eigið stílsíðusafn með hreinu CSS eða valið að nota Pico CSS sem grunn.
 
-Pico stílar merkingarbæra HTML-þætti sjálfkrafa. Ef þú notar Pico skaltu
-sækja [Pico-pakkann](https://github.com/picocss/pico/archive/refs/heads/main.zip),
-afrita `css/pico.min.css` í `css`-möppuna í verkefninu og bæta við eigin
-`css/custom.css` skránni. Tengdu skrárnar í þessari röð:
-
-```html
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="css/pico.min.css">
-<link rel="stylesheet" href="css/custom.css">
-```
-
-Þetta dæmi gerir ráð fyrir að HTML-síðan sé í rót verkefnisins. Aðlagaðu
-slóðirnar ef þú notar aðra möppuskipan. Með því að tengja `custom.css` á
-eftir Pico geturðu yfirskrifað grunnstílana án þess að breyta safninu sjálfu.
-Pico er valkostur, ekki krafa. Þú mátt byggja vefinn með eigin CSS-safni,
-til dæmis með endurnýtanlegum klösum, útlitshlutum og stuðlum fyrir
-gátlista, kort, valmynd, töflu og form.
-
-Skoðaðu [Pico CSS](https://picocss.com/docs),
-[dæmi og námsefni um Pico](Pico-namsefni/README.md) og
-[Nýungar í stílsíðuhönnun](Nýungar_CSS/README.md).
-
-### Skipulag og útlit
+### Eigið skipulag og útlit
 
 - Notaðu viðeigandi HTML-þætti, til dæmis `<header>`, `<nav>`, `<main>`,
   `<section>` og `<footer>`. Tenglar eiga að leiða á viðeigandi síður eða
   efnisþætti.
-- Notaðu [container](https://picocss.com/docs/container) og
-  [grid](https://picocss.com/docs/grid) eftir því sem hentar frumgerðinni.
-  Vefurinn á að vera læsilegur og nothæfur bæði í síma og á stærri skjám.
+
 - Veldu liti og letur út frá stílbragðinu þínu. Búðu til eigið safn með
   [CSS-breytum](https://picocss.com/docs/css-variables) fyrir lit, bil,
   letur og radíus. Endurnýtanlegar reglur, t.d. `.container`, `.cluster`,
@@ -95,11 +70,9 @@ Skoðaðu [Pico CSS](https://picocss.com/docs),
 
 ### Copilot og eigið stílsíðusafn
 
-Copilot getur aðstoðað við að koma á fót safni, útskýra nýja kóða og
-draga fram aðgengis- eða samhæfnisvandamál. Þú ert samt ábyrgur fyrir
-lausninni, staðfestir stuðning í vafra og prófar niðurstöðuna.
+Copilot getur aðstoðað við að koma á fót safni, útskýra nýja kóða og draga fram aðgengis- eða samhæfnisvandamál. Þú ert samt ábyrgur fyrir lausninni, staðfestir stuðning í vafra og prófar niðurstöðuna.
 
-Dæmi um verknað og skipun:
+[Nýungar í stílsíðuhönnun](Nýungar_CSS/README.md).
 
 1. Byrjaðu á eigin HTML og stílskilgreiningum, ekki óskum um „fallega vefsíðu“
    eingöngu.
@@ -114,13 +87,13 @@ Dæmi um verknað og skipun:
 > Útskýrið stuttlega hvern blokk og bætið við varalit fyrir `oklch()`
 > eða öðrum nýjum litagildum ef nauðsynlegt er.
 
-3. Bíddu ekki óbrotin við svarið. Skoðaðu hverja reglu, prófaðu í lítilli
+3. Ekki treysta á AI lausnir. Skoðaðu hverja reglu, prófaðu í lítilli
    skjástærð og breyttu kóðanum þegar hann hæfir ekki viðfangsefninu.
 4. Spurðu áfram um eina ákveðna bætingu í einu, til dæmis:
    „Útskýrðu þetta `:has()` dæmi“ eða „Aðlagaðu `@container` regluna þannig
    að hún hafi varagildi ef vafrinn styður ekki container queries.“
 
-Hér er dæmi um hugmyndina að stílbreyturnum sem safnið ætti að byggja á:
+Hér er dæmi að stílbreytum sem safnið gæti að byggst á:
 
 ```css
 :root {
@@ -152,10 +125,7 @@ Copilot lagði til og hvernig þú rannsakaðir eða breyttir tillögunum.
 
 Búðu til töflu með gögnum sem eiga við vefinn, til dæmis tónleikadagskrá,
 upplýsingum um leikjapalla eða samanburði á ferðum. Notaðu viðeigandi
-töfluhausa og gættu þess að taflan sé læsileg í litlum skjám, til dæmis með
-[láréttri skrunun](https://picocss.com/docs/overflow-auto).
-Töflur eru ætlaðar fyrir gögn í röðum og dálkum, ekki almennt síðuskipulag.
-Sjá [Pico: Table](https://picocss.com/docs/table).
+töfluhausa og gættu þess að taflan sé læsileg í litlum skjám.
 
 ### Form
 
@@ -166,11 +136,40 @@ vallista og textasvæði. Merktu nauðsynlega reiti með `required` og notaðu
 viðeigandi tegundir, svo sem `type="email"`, til að vafrinn geti sannreynt
 innslátt.
 
+---
+
+### Pico CSS
+
+Pico stílar merkingarbæra HTML-þætti sjálfkrafa. Ef þú notar Pico skaltu
+sækja [Pico-pakkann](https://github.com/picocss/pico/archive/refs/heads/main.zip),
+afrita `css/pico.min.css` í `css`-möppuna í verkefninu og bæta við eigin
+`css/custom.css` skránni. Tengdu skrárnar í þessari röð:
+
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/pico.min.css">
+<link rel="stylesheet" href="css/custom.css">
+```
+Með því að tengja `custom.css` á eftir Pico geturðu yfirskrifað grunnstílana án þess að breyta safninu sjálfu.
+Pico er valkostur, ekki krafa. Þú mátt byggja vefinn með eigin CSS-safni, til dæmis með endurnýtanlegum klösum, útlitshlutum og stuðlum fyrir gátlista, kort, valmynd, töflu og form.
+
+[láréttri skrunun](https://picocss.com/docs/overflow-auto).
+Töflur eru ætlaðar fyrir gögn í röðum og dálkum, ekki almennt síðuskipulag.
+Sjá [Pico: Table](https://picocss.com/docs/table).
+
+- [Pico CSS](https://picocss.com/docs),
+- [dæmi og námsefni um Pico](Pico-namsefni/README.md) og
+
+
 Pico stílar formið en tekur ekki sjálft við eða geymir gögn. Ekki er krafist
 virkrar sendingar í þessu verkefni; gerðu notanda skýrt að formið sé
 til sýnis ef engin móttaka er til staðar. Sjá
 [Pico: Forms](https://picocss.com/docs/forms) og
 [sannprófun formgagna](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation).
+
+- Notaðu [container](https://picocss.com/docs/container) og
+  [grid](https://picocss.com/docs/grid) eftir því sem hentar frumgerðinni.
+- Vefurinn á að vera læsilegur og nothæfur bæði í síma og á stærri skjám.
 
 ### SVG Tákn - _Scalable vector graphic logo_
 
