@@ -1,60 +1,43 @@
-# SVG vigurteikning - _Scalable Vector Graphics_
+# Complex Selectors
 
-Vigurteikning er XML vektormyndasnið til að skilgreina tvívíddar grafík. Vigurteikningar eru notaðar í öllum leturgerðum (_fonts_) í tölvunni þinni og flest táknin sem þú sérð í símanum þínum eru vigurteikningar.
+### Common Selectors 
 
-![SVG lógó](../SVG-symbol/Logo-200.svg)
+| Example  | Classification  | Explanation  |  
+|---|---|---|
+| h1 | Type Selector | Selects an element by its type |
+| .tagline	| Class Selector | Selects an element by the class attribute value, which may be reused multiple times per page |
+| #intro | ID Selector |	Selects an element by the ID attribute value, which is unique and to only be used once per page |
 
-Búið til einfalt SVG firmamerki (logo),  og setjið það inn á vefsíðu. Firmamerkið á að  vera staðsett efst á vefsíðunni. Látið lógóið skalast eftir viðmiðunarmörkum (breakpoints) í stílsíðu. 
+### Child Selectors
 
-Lógóið er hægt að teikna í [InkScape](https://inkscape.org/release/inkscape-1.2.2/) vektorteikniforritinu
+| Example | Classification | Explanation |
+|---|---|---|
+| article h2 | Descendant Selector | Selects an element that resides anywhere within an identified ancestor element |
+| article > p | Direct Child Selector | Selects an element that resides immediately inside an identified parent element |
 
-## Icomoon táknletur
+### Sibling Selectors 
 
-Táknletur er safn tákna sem hefur verið sett í leturgerð (_font_) og hægt er að nota á sama hátt og aðrar leturgerðir í vafra. Helstu ástæðurnar fyrir því að nota táknletur eru að þú getur breytt stærð, lit, lögun á auðveldan hátt, `font-size:` og `color:`. 
+| Example | Classification | Explanation |
+|---|---|---|
+| h2 ~ p | General Sibling Selector | Selects an element that follows anywhere after the prior element, in which both elements share the same parent |
+| h2 + p | Adjacent Sibling Selector | Selects an element that follows directly after the prior element, in which both elements share the same parent |
 
-Setjið saman ykkar eigið táknletur (icon fonts). Það er hægt að gera það á [Icomoon.io](https://icomoon.io/) vefsíðunni.  Eftir að hafa flutt táknin yfir til ykkar. Þá er hægt að meðhöndla það eins og venjulega leturfjöldskyldu (font-family) á vefsíðu. Notið táknin í efnisyfirlitið og &lt;footer> félagsmiðlatengla (_Social Media_).  
+### Attribute Selectors 
 
-* Sækið táknletrið með því að smella á „Generate Font“
-* Mappan sem Icomoon hleður inn á tölvuna þína inniheldur „style.css“ og „font“ möppu með leturtáknunum sem þú valdir. Afritaðu „style.css“ og „font“ möppuna
-* Demo.html síðan sýnir þér hvernig hægt er að setja táknin á vefsíðu.
-* Það er hægt að meðhöndla táknin eins og venjulega leturfjöldskyldu (font-family) á vefsíðu. 
+| Example | Classification | Explanation |
+|---|---|---|
+| a[target] | Attribute Present Selector | Selects an element if the given attribute is present |
+| a[href="http://google.com/"] | Attribute Equals Selector | Selects an element if the given | attribute value exactly matches the value stated |
+| a[href*="login"] | Attribute Contains Selector | Selects an element if the given attribute value contains at least once instance of the value stated |
+| a[href^="https://"] | Attribute Begins With Selector | Selects an element if the given attribute value begins with the value stated |
+| a[href$=".pdf"] | Attribute Ends With Selector | Selects an element if the given attribute value ends with the value stated |
+| a[rel~="tag"] | Attribute Spaced Selector | Selects an element if the given attribute value is whitespace-separated with one word being exactly as stated |
+| a[lang="en"] | Attribute Hyphenated Selector | Selects an element if the given attribute value is hyphen-separated and begins with the word stated |
 
-_Veljið tákn sem passa við ykkar efnisyfirlit_
+### Bjargir
 
-<!-- mynd hér í vinnslu -->
-- [Námsefni um SVG og táknletur](../SVG.md)
+- [Shayhowe, Flóknar stílsetningar - Complex Selectors](https://learn.shayhowe.com/advanced-html-css/complex-selectors/)
 
-### Námsmat 5%:  
+#### Video
 
-- SVG tákn - lógó teiknað í vektor teikniforriti (_inkScape_)
-- Icomoon táknletur (_iconfont_) með innfluttu tákni
-- Táknletur sett í HTML síðu. Mismunandi tákn í efnisyfirliti og &lt;header>
-
-#### Verkefnaskil
-
-- SVG tákn  
-- Skilaðu SVG-lógói ásamt vefsíðu og stílsíðum með öðrum skilum í **Verkefni 2** í Canvas sem **.zip** skrá.
-
-#### Einkunn verður birt í Canvas
-
-_Gangi þér vel_
-
----
-
-#### Skalanleg vigurteikning - Scalable Vector Graphics
-
-* [W3schools, SVG in HTML](https://www.w3schools.com/graphics/svg_intro.asp)
-* [InkScape teikniforritið](https://inkscape.org/)
-  * [InkScape leiðbeiningar](https://liljaeysteinn.weebly.com/inkscape/ymsar-goar-leibeiningar-fyrir-inkscape/)
-  * [InkScape Trace Bitmap Image](https://www.youtube.com/watch?v=aVPV6AtjGBg)
-  * [Inkscape custom palette](https://manjitkarve.com/posts/inkscape-custom-palette/)
-  * [Inkscape Custom Palette (YouTube video)](https://www.youtube.com/watch?v=Y1E8YWOB_Yc)
-  * [How to add round corners (_border-radius_)](https://thepixelproducer.com/how-to-add-curves-or-round-corners-in-inkscape/)
-
-#### Leturtákn - Iconfont
-
-* [Icomoon táknletur](https://icomoon.io/)
-* [How to use Icomoon fonts](http://chipcullen.com/how-to-use-icomoon-and-icon-fonts-part-1-basic-usage/)
-* [SVG tákn safn](https://www.svgrepo.com/)
-* [6 táknletur tól](https://www.webfx.com/blog/web-design/icon-font-generators/)
-
+- [Complex Selectors](https://vefhonnun.github.io/video/verkefni-2/complex-selectors.html)
