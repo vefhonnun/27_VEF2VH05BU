@@ -5,14 +5,14 @@
   color-scheme: light dark;
 
   /* Single-line Light / Dark Color Pairs */
-  --bg: light-dark(#ffffff, #0f172a);
-  --surface: light-dark(#f8fafc, #1e293b);
-  --text: light-dark(#0f172a, #f8fafc);
-  --text-muted: light-dark(#64748b, #94a3b8);
-  --accent: light-dark(#2563eb, #3b82f6);
-  --accent-hover: light-dark(#1d4ed8, #60a5fa);
-  --danger: light-dark(#dc2626, #f87171);
-  --border: light-dark(#e2e8f0, #334155);
+  --bg: light-dark(oklch(100% 0 0), oklch(21.6% 0.05 263));
+  --surface: light-dark(oklch(98% 0.006 248), oklch(27.8% 0.042 260));
+  --text: light-dark(oklch(21.6% 0.05 263), oklch(98% 0.006 248));
+  --text-muted: light-dark(oklch(55.5% 0.037 257), oklch(71% 0.035 251));
+  --accent: light-dark(oklch(55.5% 0.19 263), oklch(62.2% 0.16 256));
+  --accent-hover: light-dark(oklch(47.8% 0.18 264), oklch(71.5% 0.14 255));
+  --danger: light-dark(oklch(57.5% 0.2 27), oklch(70.6% 0.18 25));
+  --border: light-dark(oklch(92% 0.012 251), oklch(32.6% 0.05 259));
 
   /* Fluid Typography */
   --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
@@ -162,7 +162,7 @@ p {
   color: var(--text);
 
   &::backdrop {
-    background-color: rgb(0 0 0 / 0.5);
+    background-color: oklch(0% 0 0 / 0.5);
     backdrop-filter: blur(2px);
   }
 
@@ -200,7 +200,7 @@ dialog.modal {
   border-radius: var(--radius);
   background-color: var(--bg);
   color: var(--text);
-  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.25);
+  box-shadow: 0 20px 25px -5px oklch(0% 0 0 / 0.25);
 
   /* Smooth entry animation */
   opacity: 1;
@@ -213,7 +213,7 @@ dialog.modal {
   }
 
   &::backdrop {
-    background-color: rgb(0 0 0 / 0.55);
+    background-color: oklch(0% 0 0 / 0.55);
     backdrop-filter: blur(3px);
   }
 
@@ -322,7 +322,7 @@ table {
   border-radius: var(--radius);
   border: 1px solid transparent;
   background-color: var(--accent);
-  color: #ffffff;
+  color: oklch(100% 0 0);
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
