@@ -36,6 +36,7 @@ Nú á að búa til efnisyfirlit á vefsíðuna, gerið ráð fyrir að það s�
   
 ![notendatafla 2](../images/controlpanelSmall.jpg)
 
+<!--
 ### Námsmat 5%
 
 - Fellilisti í efnisyfirliti (_drop down menu_)
@@ -72,4 +73,4 @@ _Gangi þér vel_
 
 #### Video, verkefni áfangans útskýrð í máli og myndum
 
-* [VEFÞ2VH05AU - video](https://vefhonnun.github.io/video/)
+* [VEFÞ2VH05AU - video](https://vefhonnun.github.io/video/) -->
