@@ -85,9 +85,7 @@ Hér keyrir kvikunin einu sinni. Tilkynningin er sýnileg í grunnstílnum svo h
 
 Tilkynningin byrjar gagnsæ, 30 pixlum hægra megin við lokastöðuna, og færist svo á sinn stað um leið og hún birtist. Styttingin `animation: birtast 0.8s ease-out` gefur upp nafn, lengd og hraðaferil. Þar sem enginn endurtekningafjöldi er tilgreindur keyrir kvikunin einu sinni.
 
-## Aðgengi og frekara lesefni
-
-`prefers-reduced-motion: reduce` slekkur á kvikununum þegar notandi hefur óskað eftir minni hreyfingu. Notaðu hóflega hreyfingu og tryggðu að efni sé áfram aðgengilegt án hennar.
+---
 
 _Sjá einnig_
 

@@ -1,64 +1,110 @@
 # Kvikun (_animation_)
 
-Bættu eftirfarandi eiginleikum í vefinn þinn 
+Kvikun í vefhönnun er stýrð breyting á útliti eða stöðu efnis yfir tíma.
+Með CSS má nota `transition` til að mýkja breytingu sem verður vegna
+aðgerðar notanda, til dæmis þegar hnappur er virkjaður, eða `@keyframes`
+til að skilgreina hreyfingu með mörgum skrefum. 
 
-- ### Hönnun og kvikun
-  - Textatilkynning rennur yfir skjáinn frá hægri til vinstri. 
-  - Myndasýning (_slideshow_) 
-  - Viðbragsðshreyfing á hnapp (_Transform animation_)
-- ### Myndasýning (_Slideshow_)
-  - Það er hægt að búa til einfaldar myndasýningar með CSS stílum [sjá nánar hér](https://www.w3.org/Style/Examples/007/slideshow.en.html)
-- ### Viðbragðshreyfing
-  - Þegar ýtt er á hnapp (_button_) sérðu smá viðbragð við snertingunni
+> **Kvikun á að styðja skilning og notkun vefsins, ekki vera skraut eitt og sér.**
+
+## Til hvers er kvikun gagnleg?
+
+- Sýna viðbragð við aðgerð, svo sem þegar hnappur er ýttur á eða valmynd
+  opnast.
+- Gefa til kynna stöðubreytingu, til dæmis að efni sé að birtast eða að
+  aðgerð sé í vinnslu.
+- Leiða athygli að mikilvægri breytingu eða hjálpa notanda að skilja
+  samband milli tveggja skjáástanda.
+- Bæta upplifun þegar hún er hófleg, fyrirsjáanleg og í samræmi við útlit
+  og tilgang vefsins.
+
+## Hvað þarf að hafa í huga?
+
+- Hafðu skýran tilgang með hverri hreyfingu. Notandi á að skilja betur
+  hvað gerðist eða hvað hann getur gert næst.
+- Hafðu hreyfingar stuttar og hóflegar. Þær mega ekki tefja aðgang að efni
+  eða gera viðmótið ófyrirsjáanlegt.
+- Tryggðu að mikilvægt efni og virkni séu áfram aðgengileg þegar kvikun
+  er stöðvuð eða ekki studd. Ekki láta skilaboð birtast aðeins á meðan
+  hreyfing stendur yfir.
+- Virtu stillingu notanda fyrir minni hreyfingu með
+  `prefers-reduced-motion`. það er hægt að merkja þá þætti sem hafa hreyfingu með
+  `.animated` og stöðva hana fyrir notendur sem kjósa minni hreyfingu:
+
+```css
+@media (prefers-reduced-motion: reduce) {
+  .animated {
+    animation: none;
+    transition: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+```
+
+- Prófaðu kvikun með mús, lyklaborði og snertiskjá, auk þess að athuga
+  læsileika og afköst á litlum skjám.
+- Fyrir einfaldar hreyfingar skaltu helst breyta `transform` og `opacity`.
+  Breytingar á eiginleikum eins og `top`, `left`, `width` og `height` geta
+  kallað á endurútreikning á síðuskipulagi og valdið hiksti.
+
+### Hvað er ekki skynsamlegt?
+
+- Forðastu endalausa hreyfingu sem hefur engan tilgang, sjálfvirka
+  rúllandi texta, blikkandi efni og hraðar hreyfingar sem trufla lestur.
+- Ekki láta sjálfvirka myndasýningu eða hreyfingu fela efni, taka stjórn
+  af notanda eða endurtaka sig án þess að hægt sé að stöðva hana.
+- Ekki nota hreyfingu sem eina leiðina til að sýna mikilvægar upplýsingar
+  eða ástand.
+- Ekki setja hreyfingu á alla þætti eða ofnota hana til að gera viðmótið
+  „líflegra“. Of mikil kvikun getur truflað, valdið óþægindum og gert
+  síðuna erfiðari í notkun.
+
+## Verkefni: Bættu kvikun við vefinn þinn
+
+- Bættu við hóflegri viðbragðshreyfingu á hnapp, til dæmis með
+  `transform` og `transition`. Gakktu úr skugga um að hún virki við
+  notkun með lyklaborði, ekki aðeins `hover`.
+- Veldu aðra hreyfingu sem þjónar skýrum tilgangi í vefnum, til dæmis
+  að sýna efni eða stöðubreytingu með `@keyframes`.
+- Myndasýning (_slideshow_), hafðu í huga að notandi geti stjórnað henni og að myndefnið sé áfram læsilegt.
+- Myndasýning þarf að virka í helstu skjástærðum og ekki riðla skipulagi vefsíðunnar.
+- Útskýrðu stuttlega tilgang hreyfinganna í skýringatexta `/* ... */` 
 
 ---
 
-### Viðbragðshreyfing (_Transform animation_)
+### Viðbragðshreyfing
 
-  * _„transition“_  
-  * _„transform“_ 
-  * _„animation“_
+- [CSS transform](Námsefni-3/transform.md)
+- [CSS transition](Námsefni-3/transition.md)
 
-- [Sjá nánar um transition og transform](Námsefni-3/transition-form.md)
-- [CSS transform með dæmum](Námsefni-3/transform.md)
+### Kvikun (_Animation_)
+
+- [CSS kvikun](Námsefni-3/README.md)
+- [Kvikun með @keyframes](Námsefni-3/keyframes.md)
+
+---
+
+#### Lesefni
+
 - [Safn, animista.net/](https://animista.net/)
+- [Slideshow w3.org](https://www.w3.org/Style/Examples/007/slideshow.en.html#top)
 - ["Cubic Bezier" kúrfan](Námsefni-3/CSS-Cubic-Bezier.md)
-
-#### Kvikun (_Animation_)
-
-- [Sjá nánari umfjöllun um CSS-kvikun](Námsefni-3/README.md)
-- [Kvikun með @keyframes og dæmum](Námsefni-3/keyframes.md)
-- [Dæmi á W3Schools](https://www.w3schools.com/css/css3_animations.asp)
-
----
-
-#### Lesefni og annað ýtarefni
-
 * [Kvikun (_Bókin um vefforitun_)](https://bok.vefforritun.is/19.kvikun)
 * [W3Schools CSS Animation](https://www.w3schools.com/css/css3_animations.asp)
 * [CSS transitions](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions)
 * [Animation timing funtion](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function)
 * [Animate Style](https://animate.style/)
-* [Slideshow w3.org](https://www.w3.org/Style/Examples/007/slideshow.en.html#top)
 * [Slideshow CSS](https://css-tricks.com/css-only-carousel/)
 * [Cubic Bezier](https://cubic-bezier.com/)
-* [Using Cubic Besier](https://css-tricks.com/advanced-css-animation-using-cubic-bezier/)
 * [CSS Scrolling text](https://blog.hubspot.com/website/scrolling-text-css)
 * Kviktákn (_animated symbol_)
   * [CSS &#9776; - X icon](https://www.w3schools.com/howto/howto_css_menu_icon.asp)
   * [Hleðslutákn (_loader symbol_)](https://www.codingnepalweb.com/animated-loader-in-html-css/)
   * [Mælistika (_progress bar_)](https://www.codingnepalweb.com/button-progress-bar-html-css-javascript/)
-* Code Pen dæmi um kvikun
-  * [Code pen](https://codepen.io/rokobuljan/pen/XXzqKQ)
-  * [Code pen](https://codepen.io/maheshambure21/pen/qZZrxy)
-  * [Code pen](https://codepen.io/paulnoble/pen/ZYOzLG)
-  * [Code pen](https://codepen.io/jaskiranchhokar/pen/wmGXav) 
 * [Upptalning með CSS](https://css-tricks.com/animating-number-counters/#aa-the-new-school-css-solution) 
-* Safnsíður
-  * [CSS Text Animations](https://freefrontend.com/css-text-animations/)
-  * [CSS3 slideshow dæmi](https://codeshack.io/pure-css3-image-slideshow-example/)
-  * [28 Slideshow dæmi](https://freefrontend.com/css-slideshows/)
-  * [skjá-skvettur (Splash-screens)](https://speckyboy.com/splash-screen-design/)
 
 #### SVG kvikun (_Animation_)
 

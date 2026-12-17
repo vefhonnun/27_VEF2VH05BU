@@ -94,11 +94,13 @@ Hægt er að sameina mörg föll í einu `transform`-gildi eins og hér. Röð �
 | skewY(angle)  |  Defines a 2D skew transformation along the Y-axis	|
 | perspective(n)  |  Defines a perspective view for a 3D transformed element |
 
-## Aðgengi og leshæfni
+### Aðgengi og leshæfni
 
 Notandi eða kerfistjóri getur breytt `prefers-reduced-motion: reduce` á hreyfingum í kerfisstillingum sínum eða fyrirtækis. Forðastu að láta mikilvægar upplýsingar byggjast eingöngu á hreyfingu.
 
 ![aðgengi](img/Accessibility-VisualEffects.png)
+
+---
 
 _Sjá einnig_ 
 
