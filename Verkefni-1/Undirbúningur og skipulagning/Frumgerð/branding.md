@@ -12,9 +12,7 @@
 - **Branding (Hver ertu?):** Skilgreinir sjálfsmynd fyrirtækisins og byggi upp traust og tryggð til lengri tíma.
 - **Markaðssetning (Hvað býðurðu?):** Eru aðgerðirnar og auglýsingarnar sem notaðar eru til að ná til fólks og selja vörur hér og nú.
 
-Ef þú vilt kafa dýpra í efnið, láttu mig vita:
-
 - **Hvert er markmiðið þitt** (t.d. að byggja upp nýtt vörumerki, endurhanna núverandi ímynd eða læra hugtakið fyrir nám)?
 - **Hvers konar fyrirtæki** á í hlut (t.d. netverslun, þjónustufyrirtæki eða sproti)?
 
-Ég get þá gefið þér hagnýt skref eða dæmi sem henta þínum aðstæðum.
+> Hér getur þú spurt gervigreindina um ýmis atriði sem geta komið að gagni við frumgerðina.
