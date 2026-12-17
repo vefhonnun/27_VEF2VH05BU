@@ -14,9 +14,9 @@ Námskeiðinu er skipt í fjögur verkefni sem byggjast hvert á öðru. Fyrst e
    * **Hópverkefni:** Tveir eða þrír nemendur velja sjálfir viðfangsefni, skipuleggja og hanna vef um það, fullgera vefinn og birta á internetinu.
    
 
-## Námsáætlun
+### kennsluáætlun
 
-- [Námsáætlun og námsmat VEFÞ2VH05BU í Canvas](https://canvas.tskoli.is/)
+- [Kennsluáætlun og námsmat VEFÞ2VH05BU er í Canvas](https://canvas.tskoli.is/)
 
 ---
 
