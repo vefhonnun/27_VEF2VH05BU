@@ -3,12 +3,10 @@
 ![Vigrar](<myndir/pen_tool_usage.webp>)
 
 - [What is Vector Art](https://www.linearity.io/blog/what-is-vector-art/)
-- [Inkscape - The Pen Tool](https://inkscape-manuals.readthedocs.io/en/latest/pen-tool.html)
-- Breyta tungumáli viðmóts í Inkscape (_File > Preferences_)
-  - ![stillingar](<myndir/kjorstillingar-preferences.jpg>)<br>
-  Forritið notar tungumálið sem tölvan þín er stillt á. Það er hægt að breyta því hér.
+
 
 * **Inkscape**
+  - [Inkscape - The Pen Tool](https://inkscape-manuals.readthedocs.io/en/latest/pen-tool.html)
   * [UI Design in Inkscape](https://manjitkarve.com/posts/inkscape-design-1/)
     * [Inkscape custom palette](https://manjitkarve.com/posts/inkscape-custom-palette/)
   * [Inkscape Custom Palette (YouTube video)](https://www.youtube.com/watch?v=Y1E8YWOB_Yc)
