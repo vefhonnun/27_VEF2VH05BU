@@ -6,17 +6,23 @@ eða sett saman eigið stílsíðusafn með nútímalegu CSS.
 
 #### Áherslan er á að skilja, prófa og aðlaga lausnirnar sjálfur frekar en að afrita tilbúið safn.
 
-## Markmið
+### Markmið
 
-- Útfæra vef út frá markmiði, markhópi og forhönnun.
-- Nota merkingarbært HTML til að byggja upp grunnvef.
-- Búa til eigið stílsíðusafn eða nota Pico CSS sem grunn og aðlaga það.
-- Nýta nútímalegar CSS-nýjungar eins og breytur, hreiðrun, sveigjanlegt
-  skipulag og aðgengilegar myndrænar lausnir.
-- Notað gervigreind, þar á meðal Copilot, á ábyrgðan hátt til að skoða,
-  útskýra og prófa CSS lausnir.
-- Hanna sveigjanlegt útlit, töflu og form.
-- Búa til SVG-lógó.
+Taktu mið af því hvernig verkefnalausnin nýtir undirbúning 1. verkefnis:
+
+- **Skipulag:** Skýr leiðsögn, viðeigandi HTML, dálkaskipulag og sveigjanleg
+  hönnun.
+- **Útlit:** Stílsíðusafn aðlagað að viðfangsefni, lita- og leturval,
+  eigin stílar, endurnýtanlegir CSS-þættir, að minnsta kosti þrjár
+  nútímalegar CSS lausnir, SVG-lógó og forsíðumynd í þremur stærðum.
+- **Tafla:** Viðeigandi gögn, skýrir hausar og læsileiki í mismunandi
+  skjástærðum.
+- **Form:** Reitir og merkingar sem henta tilgangi þess, ásamt viðeigandi
+  sannprófun.
+- **Frágangur:** Efni og heimildir, virkir tenglar og skrár sem þarf til að
+  opna og prófa vefinn.
+- **SVG tákn** - lógó teiknað í vektor teikniforriti
+- **Táknletursafn** notað í efnisyfirliti
 
 ## Verkefnalýsing
 
@@ -58,8 +64,6 @@ undirbúningsgögn í stað þess að afrita tilbúið útlit.
 - Settu forsíðumynd sem hæfir viðfangsefninu í þrjár stærðir: small, medium og
   large. Notaðu `<picture>` eða `srcset` svo vafrinn geti valið viðeigandi
   mynd; hver mynd þarf að hafa lýsandi `alt`-texta.
-- Notaðu þróaða [eiginleika sem CSS býður upp á](<Flókin stílbrögð/README.md>) þar sem þær styðja hönnunina.
-- Búðu til einfalt SVG-lógó fyrir vefinn og veldu tákn sem henta.  Sjá einnig [SVG og táknletur](SVG.md).
 
 ### Copilot og eigið stílsíðusafn
 
@@ -110,6 +114,8 @@ Hér er dæmi að stílbreytum sem safnið gæti að byggst á:
 aðlöguð að þínu verkefni. Notkun á Copilot þarf að vera sýnileg í vinnunni:
 gerð er krafa um stutta lýsingu á því hvaða skipanir þú notaðir, hvað
 Copilot lagði til og hvernig þú rannsakaðir eða breyttir tillögunum.
+
+- Notaðu þróaða [eiginleika sem CSS býður upp á](<Flókin stílbrögð/README.md>) þar sem þær styðja hönnunina.
 
 ### Tafla
 
@@ -171,23 +177,7 @@ Dæmi:
 </header>
 ```
 
-### Markmið
-
-Taktu mið af því hvernig verkefnalausnin nýtir undirbúning 1. verkefnis:
-
-- **Skipulag:** Skýr leiðsögn, viðeigandi HTML, dálkaskipulag og sveigjanleg
-  hönnun.
-- **Útlit:** Stílsíðusafn aðlagað að viðfangsefni, lita- og leturval,
-  eigin stílar, endurnýtanlegir CSS-þættir, að minnsta kosti þrjár
-  nútímalegar CSS lausnir, SVG-lógó og forsíðumynd í þremur stærðum.
-- **Tafla:** Viðeigandi gögn, skýrir hausar og læsileiki í mismunandi
-  skjástærðum.
-- **Form:** Reitir og merkingar sem henta tilgangi þess, ásamt viðeigandi
-  sannprófun.
-- **Frágangur:** Efni og heimildir, virkir tenglar og skrár sem þarf til að
-  opna og prófa vefinn.
-- **SVG tákn** - lógó teiknað í vektor teikniforriti
-- **Táknletursafn** notað í efnisyfirliti
+- Búðu til einfalt SVG-lógó fyrir vefinn og veldu tákn sem henta.  Sjá nánar [SVG tákn og táknletur](SVG/README.md).
 
 ---
 ### Bjargir
