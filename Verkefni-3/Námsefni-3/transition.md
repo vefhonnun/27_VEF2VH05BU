@@ -198,3 +198,4 @@ _Sjá einnig_
 #### Bjargir
 
 - [TRANSITION w3schools](https://www.w3schools.com/cssref/css3_pr_transition.asp)  
+- [MDN: Using CSS animations](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations/Using_CSS_animations)

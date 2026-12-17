@@ -105,3 +105,8 @@ _Sjá einnig_
 - [CSS transition](transition.md)
 - [Kvikun með @keyframes](keyframes.md)
 - [MDN: transform](https://developer.mozilla.org/en-US/docs/Web/CSS/transform)
+
+#### Bjargir
+
+- [TRANSITION w3schools](https://www.w3schools.com/cssref/css3_pr_transition.asp)  
+- [MDN: Using CSS animations](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations/Using_CSS_animations)

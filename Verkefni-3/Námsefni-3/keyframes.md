@@ -89,6 +89,12 @@ Tilkynningin byrjar gagnsæ, 30 pixlum hægra megin við lokastöðuna, og færi
 
 `prefers-reduced-motion: reduce` slekkur á kvikununum þegar notandi hefur óskað eftir minni hreyfingu. Notaðu hóflega hreyfingu og tryggðu að efni sé áfram aðgengilegt án hennar.
 
+_Sjá einnig_
+
 - [CSS transform með dæmum](transform.md)
 - [Yfirlit um kvikun](README.md)
+
+#### Bjargir
+
+- [TRANSITION w3schools](https://www.w3schools.com/cssref/css3_pr_transition.asp)  
 - [MDN: Using CSS animations](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations/Using_CSS_animations)
