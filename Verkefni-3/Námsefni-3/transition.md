@@ -2,17 +2,6 @@
 
 CSS **transition** er einfaldasta leiðin til að búa til hreyfingu í CSS. Hún sér um að brúa bilið á milli tveggja gilda þegar eiginleika staks er breytt, þannig að breytingin gerist **mjúklega** yfir ákveðinn tíma í stað þess að gerast samstundis.
 
-| Value  |  Description |
-| ---- | ---- |
-| transition-property  |  Specifies the name of the CSS property the transition | effect is for  |
-| transition-duration  |  Specifies how many seconds or milliseconds the transition effect takes to complete  |
-| transition-timing-functi  |  Specifies the speed curve of the transition effect  |
-transition-delay  |  Defines when the transition effect will start  |
-
-Hér er það sem þú þarft að vita:
-
----
-
 ### 1. Hvernig virkar það?
 
 Transition virkar eins og „sjálfvirk millifylling“. Ef þú breytir t.d. lit á hnappi úr bláum í rauðan, þá reiknar vafrinn út alla millilitina þannig að breytingin verði eins og rennsli.
@@ -54,16 +43,10 @@ Hér er dæmi þar sem kassi verður hringlaga þegar músin fer yfir hann:
 
 ### Munurinn á Transition og Animation
 
-* **Transition:** Þarf kveikju (t.d. hover), fer bara frá punkti A til B, og er mjög einfalt í uppsetningu.
+* **Transition:** Þarf kveikju (t.d. _active_ eða _hover_), fer bara frá punkti A til B, og er mjög einfalt í uppsetningu.
 * **Animation:** Keyrir sjálfkrafa, getur haft marga punkta (A -> B -> C -> D) og getur verið í endalausri lykkju.
 
-Viltu vita hvernig maður stjórnar því að mismunandi hlutir hreyfist á mismunandi hraða í einni transition?
-
 CSS **transform** eiginleikinn er notaður til að breyta útliti og staðsetningu staka í tvívíðu (2D) eða þrívíðu (3D) rými án þess að hafa áhrif á skipulag annarra hluta á síðunni. Þegar við tölum um **kvikun** (animation), þýðir það að við látum þessar breytingar gerast smám saman yfir ákveðinn tíma.
-
-Hér eru helstu leiðirnar til að nota transform:
-
----
 
 ### Helstu tegundir transform
 
@@ -72,13 +55,7 @@ Hér eru helstu leiðirnar til að nota transform:
 * **`translate()`**: Færir stakið til hliðar eða upp og niður (t.d. `translateX(50px)`).
 * **`skew()`**: Skekkir stakið (lætur það hallast).
 
-
-
----
-
-### Hvernig verður þetta að kvikun?
-
-Til þess að breytingin sé ekki hvellstök (e. eins og smellt sé á rofa), notum við yfirleitt annað af tvennu:
+Til að gera færslu frá A til B að mýkri aðgerð en bara að smella á rofa, notum við annað af tvennu:
 
 1.  **`transition`**: Notast þegar hlutur breytist við ákveðinn atburð, t.d. þegar músin fer yfir hnapp (*hover*).
     * *Dæmi:* Hnappur stækkar mjúklega þegar þú bendir á hann.
@@ -87,11 +64,11 @@ Til þess að breytingin sé ekki hvellstök (e. eins og smellt sé á rofa), no
 
 ### Af hverju að nota transform?
 
-Stærsti kosturinn við transform er **afköst** (performance). Vafrinn vinnur úr transform-breytingum á grafíkörgjörvanum (GPU) í stað aðalörgjörvans. Það þýðir að hreyfingarnar verða „mjúkar“ og valda síður hCalculation-lagi eða harki í vafranum miðað við að breyta gildum eins og `top`, `left` eða `width`.
+Stærsti kosturinn við transform er **afköst** (_performance_). Vafrinn vinnur úr transform-breytingum á grafíkörgjörvanum (GPU) í stað aðalörgjörvans. Það þýðir að hreyfingarnar verða „mjúkar“ og valda síður hCalculation-lagi eða harki í vafranum miðað við að breyta gildum eins og `top`, `left` eða `width`.
 
 Hér er einfalt dæmi þar sem við búum til hnapp sem **stækkar** og **snýst** smávegis þegar músin er sett yfir hann (*hover*).
 
-Til að gera þetta mjúkt notum við `transition` ásamt `transform`.
+Til að mýkja hreyfinguna notum við `transition` ásamt `transform`.
 
 ---
 
