@@ -137,35 +137,28 @@ innslátt.
 ### SVG Tákn - _Scalable vector graphic logo_
 
 Nú bætir þú við sérstöku táknmerki og táknletursafni sem passa við efni
-vefsins. Notaðu [námsefnið um SVG og táknletur](SVG/README.md) og
-[ítarlegri leiðbeiningar um SVG](SVG/SVG.md) til að kanna bæði vektorritun
-og innflutning tákns í IcoMoon.
+vefsins. 
 
 - **SVG-lógó:** Búðu til eigin, einfalt lógó í Inkscape eða öðru
   vektorteikniforriti. Lógóið á að endurspegla viðfangsefnið og vera
   skalanlegt í mismunandi skjástærðum.
 - Settu lógóið á aðgengilegan stað, helst efst á hverri síðu, og notaðu
   `<img>` með lýsandi `alt`-texta eða innfellt `<svg>` með skýru `<title>`.
-- Lógóið skalast með breidd eða `clamp()` í stílsíðunni og má ekki missa
-  skýrleika, skekkjast eða verða of stórt á litlum skjá.
+<!-- Lógóið skalast með breidd eða `clamp()` í stílsíðunni og má ekki missa
+  skýrleika, skekkjast eða verða of stórt á litlum skjá.-->
 - **Táknletur:** Búðu til eigið safn með IcoMoon. Veldu að minnsta kosti
-  þrjú tákn sem eiga við efnið, t.d. í efnisyfirlit, tengla og
-  `<footer>`.
-- Afritaðu völdu leturskrárnar og `style.css` úr IcoMoon möppunni í
-  verkefnið, tengdu stílsíðuna og notaðu táknin með viðeigandi klössum og
-  aðgengilegum texta eða `aria-label`.
-- Skráðu heimildir fyrir tákn og SVG efnið sem þú sækir eða breytir.
+  þrjú tákn sem eiga við efnið og setja þau í t.d. í efnisyfirlit `nav a`, og
+  `footer a`.
+- Afritaðu leturgerðirnar (_fonts_) og `style.css` úr IcoMoon möppunni sem þú hleður inn á tölvuna þína og settu í verkefnið, tengdu stílsíðuna og notaðu táknin með viðeigandi klössum og aðgengilegum texta eða `aria-label`.
 
-Copilot getur aðstoðað við að:
-
-- útskýra hugmyndina á bak við lógóið og setja fram einfalda útlitshugmynd,
-- skrifa grunn HTML og CSS fyrir skalandi SVG eða táknletur,
-- finna möguleg aðgengisvandamál, eða
-- draga saman skrefin í IcoMoon.
+> Copilot getur aðstoðað við að:
+> - útskýra hugmyndina á bak við lógóið og setja fram einfalda útlitshugmynd,
+> - skrifa grunn HTML og CSS fyrir skalandi SVG eða táknletur,
+> - finna möguleg aðgengisvandamál.
 
 Notaðu hugmyndirnar sem upphaf, en teiknið eigið lógó og ákvarðið sjálf
 hvaða tákn passa við vefinn. Leyfðu ekki Copilot að velja lokahönnunina
-eða staðfesta að táknin séu aðgengileg án þess að þú prófir lausnina sjálfur.
+eða staðfesta að táknin séu aðgengileg án þess að þú prófir lausnina.
 
 Dæmi:
 
@@ -177,7 +170,10 @@ Dæmi:
 </header>
 ```
 
-- Búðu til einfalt SVG-lógó fyrir vefinn og veldu tákn sem henta.  Sjá nánar [SVG tákn og táknletur](SVG/README.md).
+- **Búðu til einfalt SVG-lógó fyrir vefinn og veldu tákn sem henta**. 
+- Sjá nánar [námsefnið um SVG og táknletur](SVG/README.md) og
+[ítarlegri leiðbeiningar um SVG](SVG/SVG.md) til að kanna bæði vektorritun
+og innflutning tákns í IcoMoon.
 
 ---
 ### Bjargir
