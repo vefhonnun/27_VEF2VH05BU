@@ -70,10 +70,38 @@ Settu HTML-kóðann í vefsíðu og CSS-kóðann í stílsíðuna:
 
 Hægt er að sameina mörg föll í einu `transform`-gildi eins og hér. Röð þeirra skiptir máli: til dæmis getur `rotate(45deg) translateX(50px)` gefið aðra niðurstöðu en `translateX(50px) rotate(45deg)`.
 
-## Aðgengi og frekara lesefni
+| Value  |  Description |
+| ---- | ---- |
+| none	  	|  Defines that there should be no transformation	|
+| matrix(n,n,n,n,n,n)		|  Defines a 2D transformation, using a matrix of six values	|
+| translate(x,y)  |  Defines a 2D translation	|
+| translate3d(x,y,z)		|  Defines a 3D translation	|
+| translateX(x)  |  Defines a translation, using only the value for the X-axis	|
+| translateY(y)  |  Defines a translation, using only the value for the Y-axis	|
+| translateZ(z)  |  Defines a 3D translation, using only the value for the Z-axis	|
+| scale(x,y)  	|  Defines a 2D scale transformation	|
+| scale3d(x,y,z)  |  Defines a 3D scale transformation	|
+| scaleX(x)  	|  Defines a scale transformation by giving a value for the X-axis	|
+| scaleY(y)  	|  Defines a scale transformation by giving a value for the Y-axis	|
+| scaleZ(z)  	|  Defines a 3D scale transformation by giving a value for the Z-axis|	
+| rotate(angle)  |  Defines a 2D rotation, the angle is specified in the parameter	|
+| rotate3d(x,y,z,angle)	|  Defines a 3D rotation	|
+| rotateX(angle)  |  Defines a 3D rotation along the X-axis	|
+| rotateY(angle)  |  Defines a 3D rotation along the Y-axis	|
+| rotateZ(angle)  |  Defines a 3D rotation along the Z-axis	|
+| skew(x-angle,y-angle)	|  Defines a 2D skew transformation along the X- and the Y-axis	|
+| skewX(angle)  |  Defines a 2D skew transformation along the X-axis	|
+| skewY(angle)  |  Defines a 2D skew transformation along the Y-axis	|
+| perspective(n)  |  Defines a perspective view for a 3D transformed element |
 
-Í fyrra dæminu slekkur `prefers-reduced-motion: reduce` á hreyfingunni fyrir notendur sem hafa óskað eftir minni hreyfingu í kerfisstillingum sínum. Forðastu að láta mikilvægar upplýsingar byggjast eingöngu á hreyfingu.
+## Aðgengi og leshæfni
 
-- [CSS transition og transform](transition-form.md)
+Notandi eða kerfistjóri getur breytt `prefers-reduced-motion: reduce` á hreyfingum í kerfisstillingum sínum eða fyrirtækis. Forðastu að láta mikilvægar upplýsingar byggjast eingöngu á hreyfingu.
+
+![aðgengi](img/Accessibility-VisualEffects.png)
+
+_Sjá einnig_ 
+
+- [CSS transition](transition.md)
 - [Kvikun með @keyframes](keyframes.md)
 - [MDN: transform](https://developer.mozilla.org/en-US/docs/Web/CSS/transform)

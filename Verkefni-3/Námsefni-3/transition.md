@@ -1,14 +1,20 @@
-# CSS transition og transform
-
-Sjá einnig [sérstaka umfjöllun um transform með dæmum](transform.md) og [kvikun með @keyframes](keyframes.md).
+# CSS transition 
 
 CSS **transition** er einfaldasta leiðin til að búa til hreyfingu í CSS. Hún sér um að brúa bilið á milli tveggja gilda þegar eiginleika staks er breytt, þannig að breytingin gerist **mjúklega** yfir ákveðinn tíma í stað þess að gerast samstundis.
+
+| Value  |  Description |
+| ---- | ---- |
+| transition-property  |  Specifies the name of the CSS property the transition | effect is for  |
+| transition-duration  |  Specifies how many seconds or milliseconds the transition effect takes to complete  |
+| transition-timing-functi  |  Specifies the speed curve of the transition effect  |
+transition-delay  |  Defines when the transition effect will start  |
 
 Hér er það sem þú þarft að vita:
 
 ---
 
 ### 1. Hvernig virkar það?
+
 Transition virkar eins og „sjálfvirk millifylling“. Ef þú breytir t.d. lit á hnappi úr bláum í rauðan, þá reiknar vafrinn út alla millilitina þannig að breytingin verði eins og rennsli.
 
 Til þess að transition virki þarf yfirleitt **kveikju** (trigger), eins og:
@@ -17,6 +23,7 @@ Til þess að transition virki þarf yfirleitt **kveikju** (trigger), eins og:
 * Breyting á klasa (*class*) í gegnum JavaScript.
 
 ### 2. Helstu eiginleikar
+
 Þegar þú skilgreinir transition notarðu fjórar undirstöður:
 1. **`transition-property`**: Hvað á að hreyfast? (t.d. `background-color`, `width`, eða `all`).
 2. **`transition-duration`**: Hversu lengi á það að taka? (t.d. `0.5s`).
@@ -26,6 +33,7 @@ Til þess að transition virki þarf yfirleitt **kveikju** (trigger), eins og:
 ---
 
 ### 3. Einfalt dæmi
+
 Hér er dæmi þar sem kassi verður hringlaga þegar músin fer yfir hann:
 
 ```css
@@ -45,6 +53,7 @@ Hér er dæmi þar sem kassi verður hringlaga þegar músin fer yfir hann:
 ```
 
 ### Munurinn á Transition og Animation
+
 * **Transition:** Þarf kveikju (t.d. hover), fer bara frá punkti A til B, og er mjög einfalt í uppsetningu.
 * **Animation:** Keyrir sjálfkrafa, getur haft marga punkta (A -> B -> C -> D) og getur verið í endalausri lykkju.
 
@@ -57,6 +66,7 @@ Hér eru helstu leiðirnar til að nota transform:
 ---
 
 ### Helstu tegundir transform
+
 * **`rotate()`**: Snýr stakinu um miðju sína (t.d. `rotate(45deg)`).
 * **`scale()`**: Stækkar eða minnkar stakið (t.d. `scale(1.5)` gerir hlutinn 50% stærri).
 * **`translate()`**: Færir stakið til hliðar eða upp og niður (t.d. `translateX(50px)`).
@@ -67,6 +77,7 @@ Hér eru helstu leiðirnar til að nota transform:
 ---
 
 ### Hvernig verður þetta að kvikun?
+
 Til þess að breytingin sé ekki hvellstök (e. eins og smellt sé á rofa), notum við yfirleitt annað af tvennu:
 
 1.  **`transition`**: Notast þegar hlutur breytist við ákveðinn atburð, t.d. þegar músin fer yfir hnapp (*hover*).
@@ -75,6 +86,7 @@ Til þess að breytingin sé ekki hvellstök (e. eins og smellt sé á rofa), no
     * *Dæmi:* Merki (logo) sem snýst stöðugt í hringi.
 
 ### Af hverju að nota transform?
+
 Stærsti kosturinn við transform er **afköst** (performance). Vafrinn vinnur úr transform-breytingum á grafíkörgjörvanum (GPU) í stað aðalörgjörvans. Það þýðir að hreyfingarnar verða „mjúkar“ og valda síður hCalculation-lagi eða harki í vafranum miðað við að breyta gildum eins og `top`, `left` eða `width`.
 
 Hér er einfalt dæmi þar sem við búum til hnapp sem **stækkar** og **snýst** smávegis þegar músin er sett yfir hann (*hover*).
@@ -175,3 +187,14 @@ Hér skilgreinum við hreyfimynstrið með `@keyframes` og tengjum það svo vi�
 
 ### Af hverju er þetta betra en að færa hlutinn með `top` eða `margin`?
 Eins og áður sagði þá notar **`transform`** grafíkhraðalinn þinn. Ef þú ert með marga hluti sem hreyfast stöðugt (eins og snjókorn eða stjörnur í bakgrunni), þá mun síðan ennþá keyra mjúklega á meðan aðrar aðferðir gætu látið vafrann „hökta“.
+
+---
+
+_Sjá einnig_ 
+
+- [CSS transform](transform.md) 
+- [kvikun með @keyframes](keyframes.md)
+
+#### Bjargir
+
+- [TRANSITION w3schools](https://www.w3schools.com/cssref/css3_pr_transition.asp)  
