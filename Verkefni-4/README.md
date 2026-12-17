@@ -27,7 +27,8 @@ Skilgreinið markhóp og tilgang vefsins og kynnið viðfangsefnið á skýran o
 
 ---
 
-- Lokaafurð og kynning **25%**
+- Lokaafurð **30%**
+<!--
 -	**7%** Innihald  
    	* SVG lógo er í &lt;header>
     * Myndir og texti
@@ -47,7 +48,7 @@ Skilgreinið markhóp og tilgang vefsins og kynnið viðfangsefnið á skýran o
     * Allar myndir í sérmöppu 
     * HTML5 og CSS ritháttur í lagi
 - **3%** Vefurinn birtur á internetinu 
-    * https://(_notandi_).github.io/(_undirlén_)
+    * https://(_notandi_).github.io/(_undirlén_) -->
 
 - Öllum vinnugögnum skal skilað í **Verkefni 4** í Canvas.
 
