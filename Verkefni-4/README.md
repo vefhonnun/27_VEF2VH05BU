@@ -18,16 +18,14 @@ Skilgreinið markhóp og tilgang vefsins og kynnið viðfangsefnið á skýran o
 
 ### Námsmat
 
-- Vinnuframlag samkvæmt verkáætlun **20%**
+- Vinnuframlag samkvæmt verkáætlun 
   - **Verkáætlun og skipulagning:** Verkþættir, áfangar, áætlaður tími og skilafrestir eru skráð.
   - **Verkaskipting:** Ábyrgð og verkefni hvers hópmeðlims eru skýr og tekið er mið af styrkleikum og tækifærum til að læra.
   - **Framvinda:** Staða verkefna, raunverulegur tími og breytingar á áætlun eru skráð.
   - **Vinnuframlag:** Framlag hvers nemanda er sýnilegt í vinnugögnum og samræmist verkaskiptingu eða skráðum breytingum á henni.
   - **Samvinna:** Hópmeðlimir taka þátt í samráði, gefa endurgjöf og vinna saman að yfirferð og lausn vandamála.
-
----
-
-- Lokaafurð **30%**
+- **Lokaafurð, vefur birtur á internetinu**
+  
 <!--
 -	**7%** Innihald  
    	* SVG lógo er í &lt;header>
