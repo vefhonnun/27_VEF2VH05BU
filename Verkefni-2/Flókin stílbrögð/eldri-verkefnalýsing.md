@@ -1,4 +1,4 @@
-# Flókin stílbrögð (ath! í endurvinnslu)
+# Flókin stílbrögð (ath! eldri verkefnalýsing)
 
 ### Markmið:
 Nemendur öðlast skilning á að beita flóknari stílaðferðum í CSS til að hanna betri vefsíður. 

@@ -45,7 +45,6 @@ undirbúningsgögn í stað þess að afrita tilbúið útlit.
 - Notaðu viðeigandi HTML-þætti, til dæmis `<header>`, `<nav>`, `<main>`,
   `<section>` og `<footer>`. Tenglar eiga að leiða á viðeigandi síður eða
   efnisþætti.
-
 - Veldu liti og letur út frá stílbragðinu þínu. Búðu til eigið safn með
   Stílbreytum (_variable styles_) fyrir lit, bil, letur og radíus. Endurnýtanlegar reglur, t.d. `.container`, `.cluster`,  `.grid` eða `.card`, eiga að vera á einni stað og nota þær reglulegar breytur.
 - Notaðu að minnsta kosti **þrjár nútímalegar CSS lausnir** úr
@@ -59,7 +58,7 @@ undirbúningsgögn í stað þess að afrita tilbúið útlit.
 - Settu forsíðumynd sem hæfir viðfangsefninu í þrjár stærðir: small, medium og
   large. Notaðu `<picture>` eða `srcset` svo vafrinn geti valið viðeigandi
   mynd; hver mynd þarf að hafa lýsandi `alt`-texta.
-- Notaðu þróaða [eiginleika sem CSS býður upp á](<Flókin stílbrögð/Complex-styles.md>) þar sem þær styðja hönnunina.
+- Notaðu þróaða [eiginleika sem CSS býður upp á](<Flókin stílbrögð/README.md>) þar sem þær styðja hönnunina.
 - Búðu til einfalt SVG-lógó fyrir vefinn og veldu tákn sem henta.  Sjá einnig [SVG og táknletur](SVG.md).
 
 ### Copilot og eigið stílsíðusafn
@@ -129,36 +128,6 @@ innslátt.
 
 ---
 
-### Pico CSS
-
-Öll helstu HTML tögin eru stíluð í Pico CSS sjálfkrafa. Ef þú notar Pico CSS getur þú valið um mismunandi heilstæð [litaþemu](https://picocss.com/docs/color-schemes) og síðan bætt eigin stílum og lausnum í `css/custom.css` skrána. Tengdu skrárnar í þessari röð:
-
-```html
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="css/pico.<color>.css">
-<link rel="stylesheet" href="css/custom.css">
-```
-Með því að tengja `custom.css` á eftir Pico geturðu yfirskrifað grunnstílana án þess að breyta safninu sjálfu.
-Pico er valkostur, ekki krafa. Þú mátt byggja vefinn með eigin CSS-safni, til dæmis með endurnýtanlegum klösum, útlitshlutum og stuðlum fyrir gátlista, kort, valmynd, töflu og form.
-
-[láréttri skrunun](https://picocss.com/docs/overflow-auto).
-Töflur eru ætlaðar fyrir gögn í röðum og dálkum, ekki almennt síðuskipulag.
-Sjá [Pico: Table](https://picocss.com/docs/table).
-
-- [Pico CSS](https://picocss.com/docs),
-- [dæmi og námsefni um Pico](Pico-namsefni/README.md) og
-
-
-Pico stílar formið en tekur ekki sjálft við eða geymir gögn. Ekki er krafist
-virkrar sendingar í þessu verkefni; gerðu notanda skýrt að formið sé
-til sýnis ef engin móttaka er til staðar. Sjá
-[Pico: Forms](https://picocss.com/docs/forms) og
-[sannprófun formgagna](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation).
-
-- Notaðu [container](https://picocss.com/docs/container) og
-  [grid](https://picocss.com/docs/grid) eftir því sem hentar frumgerðinni.
-- Vefurinn á að vera læsilegur og nothæfur bæði í síma og á stærri skjám.
-
 ### SVG Tákn - _Scalable vector graphic logo_
 
 Nú bætir þú við sérstöku táknmerki og táknletursafni sem passa við efni
@@ -220,6 +189,47 @@ Taktu mið af því hvernig verkefnalausnin nýtir undirbúning 1. verkefnis:
 - **SVG tákn** - lógó teiknað í vektor teikniforriti
 - **Táknletursafn** notað í efnisyfirliti
 
+---
+### Bjargir
+
+- [Nýungar í stílsíðuhönnun](Nýungar_CSS/README.md)
+- [Nútímalegar CSS lausnir – MDN](https://developer.mozilla.org/en-US/docs/Web/CSS)
+- [CSS-breytur – MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
+- [SVG og táknletur](SVG/README.md)
+- [Sveigjanlegar myndir – MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images)
+- [HTML-töflur – MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_table_basics)
+- [Form – MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms)
+- [sannprófun formgagna - MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation).
+
+---
+
+### Pico CSS
+
+Öll helstu HTML tögin eru stíluð í Pico CSS sjálfkrafa. Ef þú notar Pico CSS getur þú valið um mismunandi heilstæð [litaþemu](https://picocss.com/docs/color-schemes) og síðan bætt eigin stílum og lausnum í `css/custom.css` skrána. Tengdu skrárnar í þessari röð:
+
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/pico.<color>.css">
+<link rel="stylesheet" href="css/custom.css">
+```
+Með því að tengja `custom.css` á eftir Pico geturðu yfirskrifað grunnstílana án þess að breyta safninu sjálfu.
+
+- [Pico dæmi og námsefni ](Pico-namsefni/README.md)
+  - [Pico container](https://picocss.com/docs/container) 
+  - [Pico grid](https://picocss.com/docs/grid) 
+  - [Pico CSS](https://picocss.com/docs) 
+  -  [Pico-dæmi](Pico-namsefni/README.md)
+  -  [Pico CSS-breytur](https://picocss.com/docs/css-variables) 
+  -  [Pico litir](https://picocss.com/docs/colors)
+  -  [Pico litaþema](https://picocss.com/docs/color-schemes)
+  -  [Pico letursnið](https://picocss.com/docs/typography),
+  -  [Pico tenglar](https://picocss.com/docs/link)
+  -  [Pico hnappar](https://picocss.com/docs/button)
+  -  [Pico: Forms](https://picocss.com/docs/forms) 
+  -  [Pico: Table](https://picocss.com/docs/table) og [lárétt skrunun](https://picocss.com/docs/overflow-auto).
+
+---
+
 <!--
 ### Verkefnaskil
 
@@ -234,23 +244,3 @@ gerðir sjálfur. Prófaðu að opna vefinn úr afþjöppuðu möppunni.
 
 _Gangi þér vel_
 
----
-
-### Bjargir
-
-- [Nýungar í stílsíðuhönnun](Nýungar_CSS/README.md)
-- [Nútímalegar CSS lausnir – MDN](https://developer.mozilla.org/en-US/docs/Web/CSS)
-- [CSS-breytur – MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
-- [SVG og táknletur](SVG/README.md)
-- [Pico CSS](https://picocss.com/docs) 
-  -  [Pico-dæmi](Pico-namsefni/README.md)
-  -  [Pico CSS-breytur](https://picocss.com/docs/css-variables) 
-  -  [Pico litir](https://picocss.com/docs/colors)
-  -  [Pico litaþema](https://picocss.com/docs/color-schemes)
-  -  [Pico letursnið](https://picocss.com/docs/typography),
-  -  [Pico tenglar](https://picocss.com/docs/link)
-  -  [Pico hnappar](https://picocss.com/docs/button)
-- [Sveigjanlegar myndir – MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images)
-- [HTML-töflur – MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_table_basics)
-- [Form – MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms)
-<!-- [Myndbönd um VEFÞ2VH05BU](https://vefhonnun.github.io/video/) -->
